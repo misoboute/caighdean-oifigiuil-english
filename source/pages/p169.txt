@@ -1,0 +1,38 @@
+### PDF page 169 | original page 141
+ An Caighdeán Oifigiúil
+
+ <b>CAIBIDIL 9 | AN UIMHIR</b>
+
+ <b>9.1       Ginearálta</b>
+
+ <b>9.1.1</b>     Is iad na príomhleaganacha den uimhir sa Ghaeilge an Mhaoluimhir, an Bhunuimhir, an Uimhir Phearsanta,
+           an Orduimhir, an Codán agus an Uimhir Dheachúlach.
+
+           (a) <b>An Mhaoluimhir</b>
+                Tugtar maoluimhir ar uimhir nach dtagann ainmfhocal go díreach ar a lorg. Úsáidtear an mhaoluimhir
+                i gcomhaireamh lom, e.g., <i>a haon</i>; <i>a cúig</i>; <i>a deich</i> (féach 9.2).
+
+           (b) <b>An Bhunuimhir</b>
+                Tugtar bunuimhir ar uimhir a chuirtear roimh ainmfhocal chun líon rudaí a chur in iúl, e.g., <i>trí leabhar</i>;
+                <i>seacht gcupán</i>; <i>naoi mbád</i> (féach 9.3).
+
+           (c) <b>An Uimhir Phearsanta</b>
+                Tugtar uimhir phearsanta ar uimhir a úsáidtear chun daoine a chomhaireamh, e.g., <i>beirt bhan</i>;
+                <i>ceathrar daltaí</i>; <i>ochtar feirmeoirí</i> (féach 9.4).
+
+           (d) <b>An Orduimhir</b>
+                Tugtar orduimhir ar uimhir lena gcuirtear ionad ruda i sraith rudaí in iúl, e.g., <i>an chéad teach</i>; <i>an dara</i>
+                <i>bean</i>; <i>an fichiú haois</i> (féach 9.5).
+
+           (e) <b>An Codán</b>
+                Cainníocht uimhriúil nach slánuimhir (uimhir iomlán) is ea an codán, e.g., <i>ceathrú (1/4)</i>; <i>ceithre chúigiú</i>
+                <i>(4/5)</i>; <i>cúig shéú (5/6)</i> (féach 9.6).
+
+           (f) <b>An Uimhir Dheachúlach</b>
+                Bealach eile chun cainníocht uimhriúil nach slánuimhir a chur in iúl, agus úsáid á baint as an bpointe
+                deachúlach, is ea an uimhir dheachúlach, e.g., <i>3.1</i>; <i>7.5</i>; <i>18.49</i>; <i>34.023</i> (féach 9.7).
+
+ <b>9.1.2</b>     Tugtar rogha idir dhá chóras chun déileáil le bunuimhreacha agus le huimhreacha pearsanta sa
+           scríbhneoireacht: an Córas Seanbhunaithe agus an Córas Simplithe. Úsáidtear an Córas Seanbhunaithe le
+           huimhreacha ó 1–19 i gcónaí. Is féidir an Córas Seanbhunaithe nó an Córas Simplithe a úsáid le huimhreacha
+           ó 20 ar aghaidh.

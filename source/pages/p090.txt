@@ -1,0 +1,36 @@
+### PDF page 90 | original page 62
+    <b>4.4.3     Foirm an Iolra – Gach Tuiseal</b>
+              Cuirtear <i>-a</i> leis na haidiachtaí a chríochnaíonn ar chonsan leathan agus <i>-e</i> leis na haidiachtaí a chríochnaíonn
+              ar chonsan caol agus coimrítear aidiachtaí áirithe (ach féach lagiolraí sa ghinideach iolra, 4.3.2(b)).
+
+                   Cá bhfuil na peileadóirí <b>clúiteacha</b>?
+                   Foilseofar na haistí <b>maithe</b> san iris bhliantúil.
+                   Bhí na daoine <b>uaisle</b> i láthair inné.
+
+    <b>4.4.4     Coimriú san Uatha agus san Iolra</b>
+              Déantar coimriú sa tuiseal ginideach uatha baininscneach agus san uimhir iolra i ngach tuiseal ar na
+              haidiachtaí sa tábla seo a leanas, i measc eile, ach ní choimrítear na foirmeacha idir lúibíní.
+
+          <b>AINMNEACH UATHA                  GINIDEACH UATHA BAININSCNEACH                       IOLRA</b>
+
+      álainn                          áille                                             áille
+      aoibhinn                        aoibhne                                           aoibhne
+      bodhar                          (bodhaire)                                        bodhra
+      daibhir                         daibhre                                           daibhre
+      daingean                        daingne                                           daingne
+      deimhin                         deimhne                                           deimhne
+      dílis                           dílse                                             dílse
+      doilbhir                        doilbhre                                          doilbhre
+      domhain                         doimhne                                           doimhne
+      folamh                          foilmhe                                           folmha
+      íseal                           ísle                                              ísle
+      láidir                          láidre                                            láidre
+      milis                           milse                                             milse
+      ramhar                          raimhre                                           ramhra
+      righin                          righne                                            righne
+      saibhir                         saibhre                                           saibhre
+      sleamhain                       (sleamhaine)                                      sleamhna
+      soilbhir                        soilbhre                                          soilbhre
+      uasal                           uaisle                                            uaisle
+
+    <b>Tábla 4C</b> Coimriú san Uatha agus san Iolra

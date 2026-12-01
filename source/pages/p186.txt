@@ -1,0 +1,53 @@
+### PDF page 186 | original page 158
+       <b>AN UIMHIR              AN TUISEAL AINMNEACH                          AN TUISEAL GINIDEACH</b>
+
+                       an t-aon fhear amháin                        hata an aon fhir amháin
+      1
+                       an t-aon bhean amháin                        hata na haon mhná amháin
+
+      2                an bheirt bhan                               páistí na beirte ban
+
+      3                an triúr bádóirí                             báid an triúr bádóirí
+
+      4                an ceathrar scoláirí                         torthaí an cheathrar scoláirí
+
+      5                an cúigear fear                              gaolta an chúigear fear
+
+      6                an seisear ban                               páistí an tseisear ban
+
+      7                an seachtar bádóirí                          long an tseachtar bádóirí
+
+      8                an t-ochtar báicéirí                         cístí an ochtar báicéirí
+
+      9                an naonúr fear                               talamh an naonúr fear
+
+      10               an deichniúr girseach                        airgead an deichniúr girseach
+
+      11*              an t-aon imreoir déag                        cluiche an aon imreoir déag
+
+      12               an dáréag bádóirí                            soitheach an dáréag bádóirí
+
+    <b>Tábla 9T</b> Na hUimhreacha Pearsanta – An tAlt roimh Uimhir Phearsanta a bhfuil Ainmfhocal ar a lorg
+              *Tabhair faoi deara go gcaitear le 11 mar a chaitear leis i gcóras na mbunuimhreacha, agus nach gcuirtear
+              an t-ainmfhocal sa ghinideach (féach 9.3.7(a)(i)).
+
+              (c) <b>An aidiacht le hainmfhocal atá ar lorg uimhir phearsanta</b>
+
+                   (i) Ar lorg na huimhreach pearsanta <i>beirt</i>, is san ainmneach iolra a bhíonn an aidiacht agus
+                        séimhítear í, e.g., <i>beirt bhan cháiliúla</i>; <i>beirt ghirseach chruthaitheacha</i>; <i>beirt amhránaithe cháiliúla</i>;
+                        <i>beirt mhúinteoirí shealadacha</i>.
+
+                   (ii) Má tá an focal <i>beirt</i>, agus é sa ghinideach ach gan an t-alt a bheith roimhe, á cháiliú le <i>hainmfhocal</i>
+                        <i>+ aidiacht</i> a thagann ina dhiaidh, agus é ar lorg agus faoi réir ag ainmfhocal eile, bíonn an aidiacht
+                        atá á cháiliú san iolra agus í séimhithe, e.g., <i>moltaí bheirt léachtóirí acadúla</i>; <i>tuairimí bheirt iriseoirí</i>
+                        <i>sheanbhunaithe</i>; <i>saothar bheirt ghramadóirí chliste</i>.
+
+                   (iii) Má tá an focal <i>beirt</i>, agus é sa ghinideach ach gan an t-alt a bheith roimhe, á cháiliú le <i>hainmfhocal</i>
+                        <i>+ aidiacht</i> a thagann ina dhiaidh, agus é ar lorg agus faoi réir ag réamhfhocal comhshuite nó
+                        ainm briathartha, bíonn an aidiacht atá á cháiliú san iolra agus í séimhithe, e.g., <i>le haghaidh beirt</i>
+                        <i>mholtóirí dheasa</i>; <i>ag moladh beirt chumadóirí shamhlaíocha</i>.
+
+                   (iv) Ar lorg na n-uimhreacha pearsanta <i>triúr</i> go <i>dháréag</i> (ach féach 9.4.1(b)), is sa ghinideach iolra
+                        a bhíonn an aidiacht a ghabhann leis an ainmfhocal, e.g., <i>triúr scoláirí díograiseacha</i>; <i>ceathrar</i>
+                        <i>girseach éirimiúil</i>; <i>bád an triúr bádóirí tuirseacha</i>; <i>airgead an deichniúr ban bríomhar</i>. Léirítear
+                        samplaí leis an alt agus gan an t-alt sa tábla ina dhiaidh seo.

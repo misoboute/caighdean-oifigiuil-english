@@ -1,0 +1,50 @@
+### PDF page 52 | original page 24
+    <b>2.1.8     Gearrléiriú ar na Díochlaontaí</b>
+
+                                          <b>AN CHÉAD DÍOCHLAONADH</b>
+
+           <b>Inscne        Ainmneach Uatha       Ginideach Uatha       Ainmneach Iolra        Ginideach Iolra</b>
+      Firinscneach       Críochnaíonn ar      Caolaítear an         Bíonn ar aon fhoirm   Bíonn ar aon fhoirm
+                         chonsan leathan,     consan deiridh,       de ghnáth leis an     de ghnáth leis an
+                         e.g., <i>bád</i>, <i>cás</i>, <i>ceol</i>,   e.g., <i>báid</i>, <i>cáis</i>, <i>ceoil</i>,   nginideach uatha,   ainmneach uatha,
+                         <i>marcach</i>.             <i>marcaigh</i>.             e.g., <i>báid</i>, <i>marcaigh</i>.   e.g., <i>bád</i>, <i>marcach</i>.
+                                                                    Is ionann an fhoirm sna tuisil go léir, e.g.,
+                                                                    <i>cásanna</i>, <i>ceolta</i>.
+
+                                           <b>AN DARA DÍOCHLAONADH</b>
+
+           <b>Inscne        Ainmneach Uatha       Ginideach Uatha       Ainmneach Iolra        Ginideach Iolra</b>
+      Baininscneach,     Críochnaíonn ar      Críochnaíonn ar <i>-e</i>,   Críochnaíonn ar <i>-a</i>,   Cailltear an <i>-a</i>, e.g.,
+      ach <i>im</i>, <i>sliabh</i>.    chonsan (leathan     e.g., <i>aislinge</i>, <i>áite</i>,   e.g., <i>baintreacha</i>,   <i>baintreach</i>, <i>bróg</i>,
+                         nó caol), e.g., <i>aisling</i>,   <i>bróige</i>, <i>coille</i>, <i>foirme</i>,   <i>bróga</i>, <i>scornacha</i>.   <i>scornach</i>.
+                         <i>áit</i>, <i>baintreach</i>, <i>bróg</i>,   <i>muiníne</i>, <i>péine</i>, <i>tíre</i>;   Críochnaíonn ar -<i>a</i>, -<i>e</i>, <i>-(e)acha</i>, <i>-(e)anna</i>, -<i>í</i>,
+                         <i>coill</i>, <i>foirm</i>, <i>muinín</i>,   nó ar <i>-(a)í</i>, e.g.,   <i>-t(h)a</i>, <i>-te</i> agus is ionann an fhoirm sna tuisil
+                         <i>pian</i>, <i>scornach</i>, <i>tír</i>.   <i>baintrí</i>, <i>scornaí</i>.   go léir, e.g., <i>aislingí</i>, <i>áiteanna</i>, <i>coillte</i>, <i>foirmeacha</i>,
+                                                                    <i>pianta</i>, <i>tíortha</i>.
+                                           <b>AN TRÍÚ DÍOCHLAONADH</b>
+
+           <b>Inscne        Ainmneach Uatha       Ginideach Uatha       Ainmneach Iolra        Ginideach Iolra</b>
+      Firinscneach agus   Críochnaíonn ar     Críochnaíonn ar <i>-a</i>,   Críochnaíonn ar -<i>a</i>, <i>-acha</i>, <i>-(a)í</i>, <i>-(e)anna</i>,
+      Baininscneach      chonsan (leathan     e.g., <i>bádóra</i>, <i>éachta</i>,   <i>-ta</i>, <i>-te</i> agus is ionann an fhoirm sna tuisil go
+                         nó caol), e.g., <i>bádóir</i>,   <i>forála</i>, <i>gleanna</i>, <i>lusa</i>,   léir, e.g., <i>bádóirí</i>, <i>éachtaí</i>, <i>forálacha</i>, <i>gleannta</i>,
+                         <i>éacht</i>, <i>foráil</i>, <i>gleann</i>,   <i>tána</i>.             <i>lusanna</i>, <i>táinte</i>.
+                         <i>lus</i>, <i>táin</i>.
+                                         <b>AN CEATHRÚ DÍOCHLAONADH</b>
+
+           <b>Inscne        Ainmneach Uatha       Ginideach Uatha                 Gach Tuiseal – Iolra</b>
+      Firinscneach agus   Críochnaíonn ar ghuta nó ar <i>-ín</i> (seachas   Críochnaíonn ar -<i>(a)í</i>, -<i>(e)anna</i>, <i>-(i)te</i>, <i>-(i)the</i>,
+      Baininscneach      <i>muinín</i> agus <i>muirín</i> (sa bhrí <i>clann</i>) atá sa   <i>-nna</i>, <i>-nna</i> agus is ionann an fhoirm sna tuisil
+                         dara díochlaonadh), e.g., <i>acra</i>, <i>cailín</i>, <i>oibrí</i>,   go léir, e.g., <i>acraí</i>, <i>cailíní</i>, <i>oibrithe</i>, <i>tránna</i>.
+                         <i>trá</i>. Ní athraíonn sa ghinideach.
+
+                                          <b>AN CÚIGIÚ DÍOCHLAONADH</b>
+
+           <b>Inscne        Ainmneach Uatha       Ginideach Uatha                 Gach Tuiseal – Iolra</b>
+      Baininscneach,     Críochnaíonn ar -<i>il</i>,   Críochnaíonn ar     Críochnaíonn ar -<i>(e)acha</i>, -<i>idí</i>, -<i>na</i>, -<i>ne</i> agus
+      ach roinnt bheag   -<i>in</i>, <i>-ir</i> nó ar ghuta,   chonsan leathan,   is ionann an fhoirm sna tuisil go léir, e.g.,
+      Firinscneach       e.g., <i>athair</i>, <i>cabhail</i>,   e.g., <i>athar</i>, <i>cabhlach</i>,   <i>aithreacha</i>, <i>cabhlacha</i>, <i>cánacha</i>, <i>fichidí</i>.
+                         <i>cáin</i>, <i>fiche</i>.         <i>cánach</i>, <i>fichead</i>.
+
+    <b>Tábla 2E</b> Gearrléiriú ar na Díochlaontaí   <b>Nóta:</b>   Mar a luadh in 2.1.2, is ionann foirm don Tuiseal Ainmneach,
+                                                     don Tuiseal Cuspóireach agus don Tuiseal Tabharthach agus
+                                                     áirítear iad uile faoin teideal Ainmneach.

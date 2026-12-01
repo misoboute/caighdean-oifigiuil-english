@@ -1,0 +1,43 @@
+### PDF page 40 | original page 12
+    <b>1.5.2</b>     Sa tábla thíos, léirítear an tionchar a bhíonn ag an alt ar an ainmfhocal sa tuiseal ginideach uatha.
+
+                                               <b>FIRINSCNEACH</b>
+
+                                                         <b>Foirm        An Tionchar</b>
+                 <b>Túslitir an Ainmfhocail                                                      Samplaí</b>
+                                                        <b>an Ailt       ar an Túslitir</b>
+
+                   <b>consan inséimhithe*</b>                                                  barr an chnoic
+                                                       <b>an            séimhiú</b>
+                   <b>(seachas <i>d</i>, <i>t</i> agus <i>s</i>)</b>                                                hata an fhir
+
+                                                                                        chun an diabhail
+      <b>Consan</b>       <b><i>d</i> agus <i>t</i></b>                            <b>an            gan aon athrú</b>
+                                                                                        doras an tí
+
+                   <b><i>s</i></b>                                                                    tús an tsaoil
+                                                       <b>an</b>            <b><i>t</i> roimhe</b>
+                   <b><i>(</i>seachas <i>sc-</i></b>, <b><i>sf-</i></b>, <b><i>sm-</i></b>, <b><i>sp-</i></b>, <b><i>st-</i> nó <i>sv-</i></b>)                             pas an tSeapánaigh
+
+                                                                                        de réir an ailt
+      <b>Guta         gach guta                           an            gan aon athrú</b>      faoi réir an Achta
+                                                                                        pas an Albanaigh
+
+                                              <b>BAININSCNEACH</b>
+
+                                                         <b>Foirm        An Tionchar</b>
+                 <b>Túslitir an Ainmfhocail                                                      Samplaí</b>
+                                                        <b>an Ailt       ar an Túslitir</b>
+
+                                                                                        leac na fuinneoige
+                                                                                        deireadh na caibidle
+      <b>Consan       gach consan                         na            gan aon athrú</b>
+                                                                                        bun na sráide
+                                                                                        muintir na Téalainne
+
+                                                                                        timpeall na háite
+      <b>Guta         gach guta                           na</b>            <b><i>h</i> roimhe</b>
+                                                                                        foireann na hÍsiltíre
+
+    <b>Tábla 1F</b> An Tuiseal Ginideach Uatha                                           *Is iad seo na consain inséimhithe:
+                                                                                           <i>b</i>, <i>c</i>, <i>d</i>, <i>f</i>, <i>g</i>, <i>m</i>, <i>p</i>, <i>s</i> agus <i>t</i>

@@ -1,0 +1,35 @@
+### PDF page 134 | original page 106
+    <b>5.6.2     An tIolra</b>
+
+              Tá roinnt ainmneacha briathartha ann a úsáidtear mar ghnáth-ainmfhocail freisin. Bíonn foirm iolra
+              orthu sin de réir an díochlaonta lena mbaineann siad.
+
+              (a) I gcás ainmneacha briathartha a chríochnaíonn ar <i>-(e)adh</i>, is gnách <i>-taí</i> (<i>-tí</i>) a chur in ionad an
+                   <i>-(e)adh</i> más <i>-ch</i>, <i>-d, -l</i>, <i>-ll</i>, <i>-n</i>, <i>-rr -s</i> nó <i>-t</i> is críoch don fhréamh, agus <i>-thaí</i> (<i>-thí</i>), más consan eile
+                   is críoch di, e.g., <i>baisteadh</i>, <i>baistí</i>; <i>casadh</i>, <i>castaí</i>; <i>cinneadh</i>, <i>cinntí</i>; <i>moladh</i>, <i>moltaí</i>; <i>pósadh</i>, <i>póstaí</i>;
+                   <i>tarscaoileadh</i>, <i>tarscaoiltí</i>; <i>bloscadh</i>, <i>bloscthaí</i>; <i>colscaradh</i>, <i>colscarthaí</i>; <i>crapadh</i>, <i>crapthaí</i>; <i>loscadh</i>,
+                   <i>loscthaí</i>; <i>madhmadh</i>, <i>madhmthaí</i>; <i>scríobadh</i>, <i>scríobthaí</i>; <i>speireadh</i>, <i>speirthí</i>; <i>tíolacadh</i>, <i>tíolacthaí</i>, nó
+                   corruair <i>-teacha</i>, <i>-thacha</i>, e.g., <i>filleadh</i>, <i>fillteacha</i>; <i>gearradh</i>, <i>gearrthacha</i>.
+
+              (b) I gcás ainmneacha briathartha ilsiollacha a chríochnaíonn ar <i>-(i)ú</i>, cuirtear <i>-(u)ithe</i> in ionad an <i>-(i)ú</i>, e.g.,
+                   <i>athrú</i>, <i>athruithe</i>; <i>ceartú</i>, <i>ceartuithe</i>; <i>cruinniú</i>, <i>cruinnithe</i>; <i>fiosrú</i>, <i>fiosruithe</i>; <i>míniú</i>, <i>mínithe</i>; <i>ordú</i>, <i>orduithe</i>;
+                   <i>scrúdú</i>, <i>scrúduithe</i>; <i>toiliú</i>, <i>toilithe</i>.
+
+              (c) I gcás ainmneacha briathartha a chríochnaíonn ar <i>-áil</i>, leathnaítear an <i>l</i> agus cuirtear <i>-acha</i> leis,
+                   e.g., <i>admháil</i>, <i>admhálacha</i>; <i>ofráil</i>, <i>ofrálacha</i>.
+
+              (d) I gcás ainmneacha briathartha a chríochnaíonn ar <i>-cht</i>, cuirtear <i>-aí</i> leo, e.g., <i>gluaiseacht</i>, <i>gluaiseachtaí</i>,
+                   agus cuirtear <i>-í</i> le hainmneacha briathartha a chríochnaíonn ar <i>-lt</i>, <i>-nt</i>, <i>-rt</i>, e.g., <i>bagairt</i>, <i>bagairtí</i>;
+                   <i>creidiúint</i>, <i>creidiúintí</i>; <i>oscailt</i>, <i>oscailtí</i>; <i>tairiscint</i>, <i>tairiscintí</i>.
+
+              (e) I gcás ainmneacha briathartha aonsiollacha a chríochnaíonn ar ghuta, cuirtear <i>-nna</i> nó, corruair, <i>-ite</i>
+                   leo, e.g., <i>breo</i>, <i>breonna</i>; <i>brú</i>, <i>brúnna</i>; <i>cló</i>, <i>clónna</i>; <i>dó</i>, <i>dónna</i>; <i>liú</i>, <i>liúnna</i>; <i>meá</i>, <i>meánna</i>; <i>sú</i>, <i>súnna</i>; <i>crú</i>,
+                   <i>crúite</i>; <i>rá</i>, <i>ráite</i>; <i>sá</i>, <i>sáite</i>.
+
+    <b>5.7       An Aidiacht Bhriathartha</b>
+
+    <b>5.7.1     Réimíreanna leis an Aidiacht Bhriathartha</b>
+
+              Úsáidtear na réimíreanna <i>do-</i>, <i>in-</i>, <i>so-</i> le foirm na haidiachta briathartha chun rangabhálacha a dhéanamh,
+              e.g., <i>dochoiscthe</i>, <i>dofheicthe</i>, <i>doghluaiste</i>, <i>dothuigthe</i>, <i>indéanta</i>, <i>inscrúdaithe</i>, <i>sofheicthe</i>, <i>sofhoghlamtha</i>,
+              <i>sophacáilte</i>. (Féach 4.12 le haghaidh tuilleadh eolais ar an aidiacht bhriathartha.)

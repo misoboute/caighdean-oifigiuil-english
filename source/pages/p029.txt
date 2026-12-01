@@ -1,0 +1,42 @@
+### PDF page 29 | original page 1
+ An Caighdeán Oifigiúil
+
+ <b>CAIBIDIL 1 | AN tALT</b>
+
+ <b>1.1       Ginearálta</b>
+
+ <b>1.1.1</b>     Alt amháin atá sa Ghaeilge – an t-alt cinnte. Deirtear gur <i>ainmfhocal cinnte</i> ainmfhocal atá faoi réir ag an
+           alt. Tá dhá fhoirm den alt ann: <i>an</i> agus <i>na</i>. Is roimh an ainmfhocal a chuirtear an t-alt, e.g., <i>an baile</i>; <i>an</i>
+           <i>mhír</i>; <i>na caoirigh</i>; <i>teach na cúirte</i>; nó roimh cibé focal a chuirtear roimh an ainmfhocal lena cháiliú, e.g., <i>an</i>
+           <i>uile dhuine</i>; <i>scéal mhadra na n-ocht gcos</i>; <i>tús na chéad seachtaine</i>. Is féidir an t-alt a chur in ionad na
+           haidiachta sealbhaí, e.g., <i>Tá an croí ag cur air</i>; <i>Bhí an ghrian ag baint na súl asam</i>.
+
+ <b>1.1.2</b>     Is litir bheag a bhíonn ar an alt i lár abairte, e.g., <i>Nach raibh tú ag an Oireachtas i mbliana?</i>; <i>Bhí aithne</i>
+           <i>mhaith agam ar an Seabhac</i>; ach amháin i gcásanna áirithe amhail teidil foilseachán, e.g., <i>Cé a scríobh</i> An
+           tOileánach<i>?</i>
+
+ <b>1.1.3</b>     Má tá teideal a bhfuil an t-alt ann (féach1.1.5(a), (b) agus (c)) á scríobh ina aonar, mar shampla ar fhógra
+           poiblí nó ar cheannpháipéar, cuirtear an t-alt leis i gcónaí agus is ceannlitir a bhíonn air, e.g., <i>An</i>
+           <i>Ghníomhaireacht um Thacaíocht Teaghlaigh</i>; <i>Na Coimisinéirí Ioncaim</i>; <i>An Ceoláras Náisiúnta</i>.
+
+ <b>1.1.4</b>     Cuirtear fleiscín idir an réamhlitir <i>t</i> agus guta, ach amháin nuair is ceannlitir an guta, e.g., <i>an t-ospidéal</i>, <i>an</i>
+           <i>tAlbanach</i>. Ní chuirtear fleiscín idir an réamhlitir <i>t</i> agus <i>s</i>, e.g., <i>an tsaoirse</i>; <i>an tSionainn</i>; <i>tús an tsaoil</i>; ná idir
+           an réamhlitir <i>h</i> agus guta, e.g., <i>na hainmneacha</i>; <i>lár na habairte</i>; <i>stair na hUachtaránachta</i>.
+
+ <b>1.1.5</b>     Úsáidtear an t-alt sna cásanna seo a leanas.
+
+           (a) <b>Teidil oifige</b>, e.g., <i>an tAire Airgeadais</i>, <i>an Príomh-Oifigeach Feidhmiúcháin</i>, <i>an Taoiseach</i>, <i>Ard-Rúnaí na</i>
+                <i>Náisiún Aontaithe</i>.
+
+                Beidh <b>an tAire Airgeadais</b> ag freastal ar an gcruinniú.
+                Cá bhfuil <b>an Príomh-Oifigeach Feidhmiúcháin</b>?
+                Tá <b>an Taoiseach</b> ag labhairt leis na daltaí.
+                An é sin <b>Ard-Rúnaí na Náisiún Aontaithe</b>?
+
+           (b) <b>Teidil ranna rialtais agus comhlachtaí stáit</b>, e.g., <i>an Roinn Oideachais agus Scileanna</i>, <i>an Oifig um</i>
+                <i>Rialú Tobac</i>, <i>Feidhmeannacht na Seirbhíse Sláinte</i>, <i>an Phríomh-Oifig Staidrimh</i>.
+
+                Is san fhoirgneamh sin thall atá <b>an Roinn Oideachais agus Scileanna</b>.
+                Chuaigh Seán go dtí <b>an Oifig um Rialú Tobac</b>.
+                Tá <b>Feidhmeannacht na Seirbhíse Sláinte</b> an-ghnóthach.
+                Seo <b>an Phríomh-Oifig Staidrimh</b>.

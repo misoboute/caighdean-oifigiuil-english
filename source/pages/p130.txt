@@ -1,0 +1,43 @@
+### PDF page 130 | original page 102
+    <b>5.6       Díochlaonadh an Ainm Bhriathartha</b>
+
+    <b>5.6.1     An Ginideach</b>
+
+              (a) Is ionann foirm de ghnáth do ghinideach an ainm bhriathartha agus don aidiacht bhriathartha sna
+                   cásanna a léirítear sa tábla thíos:
+
+      <b>Tréith                                      Ainm Briathartha               Foirm an Ghinidigh</b>
+
+      Ainmneacha briathartha a chríochnaíonn ar   bearradh                       scian bhearrtha
+      <i>-(e)adh</i>
+                                                  cáineadh                       rún cáinte
+                                                  folcadh                        dabhach folctha
+                                                  moladh                         dán molta
+
+      Ainmneacha briathartha aonsiollacha         cló                            leabhar clóite
+      a chríochnaíonn ar ghuta fada nó ar
+                                                  reo                            uachtar reoite
+      dhéfhoghar
+                                                  sú                             páipéar súite
+
+      Ainmneacha briathartha ilsiollacha a        cónaí                          áit chónaithe
+      chríochnaíonn ar ghuta fada
+                                                  éalú                           bealach éalaithe
+                                                  ionsaí                         lucht ionsaithe
+
+      Ainmneacha briathartha a chríochnaíonn ar   cuimilt                        barr cuimilte
+      <i>-ilt</i>, <i>-in(g)t</i> (ach amháin <i>-áint</i>, <i>-úint</i>), <i>-irt</i>
+                                                  cosaint                        gléas cosanta
+                                                  labhairt                       deis labhartha
+
+      Roinnt ainmneacha briathartha firinscneacha   coimeád                      fear coimeádta
+      a chríochnaíonn ar chonsan leathan
+                                                  léamh                          lucht léite
+                                                  scríobh                        an focal scríofa
+
+      Corrainm briathartha eile                   bruith                         práta bruite
+                                                  druidim                        dorn druidte
+
+    <b>Tábla 5AA</b> Díochlaonadh an Ainm Bhriathartha – Ginideach an Ainm Bhriathartha ar Aon Fhoirm leis an Aidiacht Bhriathartha
+              <b>Nóta:</b>     Níl gnáthghinideach de réir ceann de na díochlaontaí (féach 3.3.4) ag ainmneacha briathartha
+                        a chríochnaíonn ar <i>-(e)adh</i> nó a chríochnaíonn ar ghuta fada, e.g., <i>bearradh, cló, cónaí</i>.

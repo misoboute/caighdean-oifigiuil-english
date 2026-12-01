@@ -1,0 +1,56 @@
+### PDF page 193 | original page 165
+ <b>9.6.2     An tAinmneoir</b>
+
+           (a) <b>An tAinmneoir 2–19</b>
+
+                Taispeántar sa tábla seo a leanas dhá rogha chun codáin a scríobh ar codáin iad ina bhfuil ainmneoir
+                ó 2–19 agus an t-uimhreoir 1.
+
+                     <b>AN               AN LEAGAN                           AN                AN LEAGAN</b>
+   <b>AN CODÁN                                             AN CODÁN</b>
+                     <b>tAINMNEOIR       LE <i>cuid</i></b>                             <b>tAINMNEOIR        LE <i>cuid</i></b>
+
+                                                                                            an t-aondéagú
+   1/2               leath             an leathchuid    1/11              aondéagú
+                                                                                            cuid
+
+                                                                                            an dódhéagú
+   1/3               trian             an tríú cuid     1/12              dódhéagú
+                                                                                            cuid
+
+                                                                                            an trídéagú
+   1/4               ceathrú           an ceathrú cuid   1/13             trídéagú
+                                                                                            cuid
+
+                                                                                            an
+   1/5               cúigiú            an cúigiú cuid   1/14              ceathairdéagú     ceathairdéagú
+                                                                                            cuid
+
+                                                                                            an cúigdéagú
+   1/6               séú               an séú cuid      1/15              cúigdéagú
+                                                                                            cuid
+
+                                                                                            an sédéagú
+   1/7               seachtú           an seachtú cuid   1/16             sédéagú
+                                                                                            cuid
+
+                                                                                            an seachtdéagú
+   1/8               ochtú             an t-ochtú cuid   1/17             seachtdéagú
+                                                                                            cuid
+
+                                                                                            an t-ochtdéagú
+   1/9               naoú              an naoú cuid     1/18              ochtdéagú
+                                                                                            cuid
+
+                                                                                            an naoidéagú
+   1/10              deichiú           an deichiú cuid   1/19             naoidéagú
+                                                                                            cuid
+
+ <b>Tábla 9Y</b> Na Codáin – An tAinmneoir 2–19
+
+           (b) <b>An tAinmneoir 20+</b>
+
+                Tugtar samplaí sa tábla seo a leanas den tslí a ndéileáiltear le hainmneoirí os cionn 20 (seachas na
+                deicheanna) nuair is 1 an t-uimhreoir. Is gnách an leagan le <i>cuid</i> a úsáid i gcás codáin den sórt sin. Is
+                ionann comhréir an leagain sin agus an chomhréir a úsáidtear sna maoluimhreacha ach go gcuirtear
+                orduimhir in ionad na maoluimhreach ag an deireadh agus go bhfágtar an mhír uimhriúil <i>a</i> ar lár.

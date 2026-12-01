@@ -1,0 +1,37 @@
+### PDF page 6 | original page vi
+            <b>3.3.4</b>       An tAinmfhocal Éiginnte – Ainmfhocail Éiginnte a úsáidtear mar Ainmneacha     <b>47</b>
+                        Briathartha
+            <b>3.3.5</b>       An tAinmfhocal Éiginnte – Clásail Ainm Bhriathartha nach Abairtí              <b>48</b>
+                        Neamhspleácha
+            <b>3.3.6</b>       An tAinmfhocal Éiginnte – Téarmaí ar leith                                    <b>49</b>
+            <b>3.3.7</b>       Cainníocht Chinnte i Liosta                                                   <b>49</b>
+            <b>3.3.8</b>       An tAinmfhocal Éiginnte – Cáilitheoirí                                        <b>50</b>
+            <b>3.3.9</b>       Ainmfhocal Éiginnte Cáilithe atá faoi réir ag Ainm Briathartha                <b>51</b>
+                        a bhfuil <i>ag</i> nó <i>do</i> (nó <i>a</i> as <i>do</i>) roimhe
+            <b>3.3.10</b>      Ainmfhocal Éiginnte Cáilithe atá faoi réir ag Réamhfhocal Comhshuite          <b>52</b>
+            <b>3.3.11</b>      Ainmfhocal Éiginnte Cáilithe atá faoi réir ag Cainníocht Éiginnte             <b>53</b>
+            <b>3.3.12</b>      Foirm an Ghinidigh                                                            <b>53</b>
+            <b>3.3.13</b>      Achoimre ar Fhoirm an Ainmnigh in ionad an Ghinidigh                          <b>54</b>
+
+        <b>Caibidil 4      An Aidiacht                                                                   57</b>
+        <b>4.1</b>             An Aidiacht Cháilíochta                                                       <b>57</b>
+        <b>4.2</b>             Inscne, Tuiseal agus Uimhir na hAidiachta Cáilíochta                          <b>57</b>
+        <b>4.3</b>             Díochlaonadh na hAidiachta                                                    <b>59</b>
+        <b>4.4</b>             An Chéad Díochlaonadh                                                         <b>60</b>
+        <b>4.5</b>             An Dara Díochlaonadh                                                          <b>63</b>
+        <b>4.6</b>             An Tríú Díochlaonadh                                                          <b>63</b>
+        <b>4.7</b>             Achoimre ar Dhíochlaontaí na nAidiachtaí                                      <b>64</b>
+        <b>4.8</b>             Céimeanna Comparáide na hAidiachta                                            <b>66</b>
+        <b>4.9</b>             An Aidiacht Shealbhach                                                        <b>67</b>
+        <b>4.10</b>            An Aidiacht Thaispeántach                                                     <b>67</b>
+        <b>4.11</b>            An Aidiacht Fhaisnéiseach                                                     <b>67</b>
+        <b>4.12</b>            An Aidiacht Bhriathartha                                                      <b>67</b>
+
+        <b>Caibidil 5      An Briathar                                                                   69</b>
+        <b>5.1</b>             Na Briathra Rialta                                                            <b>69</b>
+        <b>5.2</b>             An Chéad Réimniú                                                              <b>71</b>
+        <b>5.3</b>             An Dara Réimniú                                                               <b>83</b>
+        <b>5.4</b>             Na Briathra Neamhrialta                                                       <b>88</b>
+        <b>5.5</b>             An tAinm Briathartha                                                          <b>100</b>
+        <b>5.6</b>             Díochlaonadh an Ainm Bhriathartha                                             <b>102</b>
+        <b>5.7</b>             An Aidiacht Bhriathartha                                                      <b>106</b>

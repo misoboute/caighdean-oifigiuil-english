@@ -1,0 +1,36 @@
+### PDF page 11 | original page xi
+    <b>Caibidil 5       An Briathar</b>
+    <b>An Tagairt       An Teideal                                                                    lch</b>
+    <b>5A</b>               An Fhoirm Scartha <i>muid</i>                                                        <b>70</b>
+    <b>5B</b>               An Chéad Réimniú – Réimniú an Bhriathair <i>mol</i>                                  <b>71</b>
+    <b>5C</b>               An Chéad Réimniú – Réimniú an Bhriathair <i>bris</i>                                 <b>72</b>
+    <b>5D</b>               An Chéad Réimniú – Réimniú an Bhriathair <i>sábháil</i>                              <b>74</b>
+    <b>5E</b>               An Chéad Réimniú – Réimniú an Bhriathair <i>tíolaic</i>                              <b>75</b>
+    <b>5F</b>               An Chéad Réimniú – Réimniú an Bhriathair <i>cráigh</i>                               <b>77</b>
+    <b>5G</b>               An Chéad Réimniú – Réimniú an Bhriathair <i>dóigh</i>                                <b>78</b>
+    <b>5H</b>               An Chéad Réimniú – Réimniú an Bhriathair <i>léigh</i>                                <b>80</b>
+    <b>5I</b>               An Chéad Réimniú – Réimniú an Bhriathair <i>nigh</i>                                 <b>81</b>
+    <b>5J</b>               An Dara Réimniú – Réimniú an Bhriathair <i>beannaigh</i>                             <b>83</b>
+    <b>5K</b>               An Dara Réimniú – Réimniú an Bhriathair <i>cruinnigh</i>                             <b>84</b>
+    <b>5L</b>               An Dara Réimniú – Réimniú an Bhriathair <i>ceangail</i>                              <b>85</b>
+    <b>5M</b>               An Dara Réimniú – Réimniú an Bhriathair <i>díbir</i>                                 <b>86</b>
+    <b>5N</b>               Na Briathra Neamhrialta – Réimniú an Bhriathair <i>abair</i>                         <b>89</b>
+    <b>5O</b>               Na Briathra Neamhrialta – Réimniú an Bhriathair <i>beir</i>                          <b>90</b>
+    <b>5P</b>               Na Briathra Neamhrialta – Réimniú an Bhriathair <i>bí</i>                            <b>91</b>
+    <b>5Q</b>               Na Briathra Neamhrialta – Réimniú an Bhriathair <i>clois</i>/<i>cluin</i>                   <b>92</b>
+    <b>5R</b>               Na Briathra Neamhrialta – Réimniú an Bhriathair <i>déan</i>                          <b>93</b>
+    <b>5S</b>               Na Briathra Neamhrialta – Réimniú an Bhriathair <i>faigh</i>                         <b>94</b>
+    <b>5T</b>               Na Briathra Neamhrialta – Réimniú an Bhriathair <i>feic</i>                          <b>95</b>
+    <b>5U</b>               Na Briathra Neamhrialta – Réimniú an Bhriathair <i>ith</i>                           <b>96</b>
+    <b>5V</b>               Na Briathra Neamhrialta – Réimniú an Bhriathair <i>tabhair</i>                       <b>97</b>
+    <b>5W</b>               Na Briathra Neamhrialta – Réimniú an Bhriathair <i>tar</i>                           <b>98</b>
+    <b>5X</b>               Na Briathra Neamhrialta – Réimniú an Bhriathair <i>téigh</i>                         <b>99</b>
+    <b>5Y</b>               Ainmneacha Briathartha – An Chéad Réimniú                                     <b>100</b>
+    <b>5Z</b>               Ainmneacha Briathartha – An Dara Réimniú                                      <b>101</b>
+    <b>5AA</b>              Díochlaonadh an Ainm Bhriathartha – Ginideach an Ainm Bhriathartha ar Aon     <b>102</b>
+                     Fhoirm leis an Aidiacht Bhriathartha
+    <b>5BB</b>              Díochlaonadh an Ainm Bhriathartha – Ainmneacha Briathartha Áirithe            <b>103</b>
+    <b>5CC</b>              Díochlaonadh an Ainm Bhriathartha – Gnáth-Ainmfhocail a úsáidtear chun        <b>103</b>
+                     Feidhmeanna de chuid Ainm Briathartha a dhéanamh
+    <b>5DD</b>              Díochlaonadh an Ainm Bhriathartha – Athleaganacha ar Ainmneacha               <b>104</b>
+                     Briathartha

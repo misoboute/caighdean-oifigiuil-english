@@ -1,0 +1,47 @@
+### PDF page 86 | original page 58
+    <b>4.2.4     Séimhiú ar Aidiacht Cháilíochta san Uimhir Uatha</b>
+
+              Fágtar aidiacht lom nó cuirtear séimhiú uirthi bunaithe ar inscne agus tuiseal an ainmfhocail atá á cháiliú
+              léi. Léirítear na cásanna sa tábla thíos. Féach an plé ar dhíochlaonadh na haidiachta (4.3) chun eolas a fháil
+              ar athrú foirme (seachas séimhiú) ar an aidiacht féin.
+
+                                       <b>AINMFHOCAL                                 AINMFHOCAL</b>
+         <b>AN TUISEAL</b>
+                                   <b>FIRINSCNEACH UATHA                        BAININSCNEACH UATHA</b>
+
+      <b>Ainmneach</b>                 <i>gan séimhiú                               séimhiú</i>
+      <b>agus Cuspóireach</b>
+                                an fear <b>beag</b>                              an bhean <b>bheag</b>
+
+      <b>Gairmeach</b>                 <i>séimhiú                                   séimhiú</i>
+                                a fhir <b>bhig</b>                               a bhean <b>bheag</b>
+
+      <b>Tabharthach*</b>              <i>gan séimhiú                               séimhiú</i>
+                                ar an bhfear <b>beag</b>                         ar an mbean <b>bheag</b>
+
+      <b>Ginideach</b>                 <i>séimhiú                                   gan séimhiú</i>
+                                clann an fhir <b>bhig</b>                        clann na mná <b>bige</b>
+
+    <b>Tábla 4A</b> Séimhiú ar Aidiacht Cháilíochta san Uimhir Uatha                    *Ach féach 1.7 Córas an tSéimhithe
+
+    <b>4.2.5     Séimhiú ar Aidiacht Cháilíochta san Uimhir Iolra</b>
+
+              San uimhir iolra, séimhítear túschonsan aidiachta má chríochnaíonn an t-ainmfhocal iolra ar chonsan caol,
+              mar atá sa tábla thíos (féach freisin 10.3.1).
+
+                        <b>SÉIMHIÚ                                           GAN SÉIMHIÚ</b>
+
+      <b>Ainmfhocal dar críoch consan caol san iolra    Ainmfhocal dar críoch consan leathan nó guta san iolra</b>
+
+      na báid <b>fhada</b>                                  na cailíní <b>cliste</b>
+      na costais <b>shonracha</b>                           na doirse <b>móra</b>
+      na foirgnimh <b>bhreátha</b>                          na páirceanna <b>móra</b>
+      na fir <b>bheaga</b>                                  na táilliúirí <b>costasacha</b>
+      na goirt <b>mhóra</b>                                 clanna na mban <b>cáiliúil</b>
+      na héisc <b>gheala</b>                                clanna na bhfear <b>beag</b>
+      na húdair <b>cháiliúla</b>                            éifeacht na bhforálacha <b>forlíontacha</b>
+      na nóiméid <b>dheireanacha</b>                        méid na bhfuinneog <b>cearnach</b>
+      na pinn <b>ghorma</b>                                 obair na ngaibhne <b>dubha</b>
+      na sparáin <b>theanna</b>                             seirbhísí na leabharlann <b>poiblí</b>
+
+    <b>Tábla 4B</b> Séimhiú ar Aidiacht Cháilíochta san Uimhir Iolra

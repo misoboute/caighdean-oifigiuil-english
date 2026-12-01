@@ -1,0 +1,1625 @@
+[
+{
+"letter": "A"
+},
+{
+"lvl": 0,
+"term": "acrainm",
+"main": true,
+"pages": "41–43"
+},
+{
+"lvl": 2,
+"term": "feidhm aidiachtach",
+"main": false,
+"pages": "43"
+},
+{
+"lvl": 2,
+"term": "gan an t-alt",
+"main": false,
+"pages": "42"
+},
+{
+"lvl": 2,
+"term": "iolra",
+"main": false,
+"pages": "43"
+},
+{
+"lvl": 2,
+"term": "leis an alt",
+"main": false,
+"pages": "42–43"
+},
+{
+"lvl": 0,
+"term": "aidiacht",
+"main": true,
+"pages": "57–67"
+},
+{
+"lvl": 2,
+"term": "achoimre",
+"main": false,
+"pages": "64–65"
+},
+{
+"lvl": 2,
+"term": "aidiachtaí aonsiollacha",
+"main": false,
+"pages": "60–61"
+},
+{
+"lvl": 2,
+"term": "aidiacht cháilíochta",
+"main": false,
+"pages": "51–53, 57–58, 67, 182"
+},
+{
+"lvl": 2,
+"term": "aidiacht rannach",
+"main": false,
+"pages": "172, 197"
+},
+{
+"lvl": 2,
+"term": "aidiacht shealbhach",
+"main": false,
+"pages": "1, 37, 44–45, 53, 67, 133–137, 140, 160–161, 172, 184, 188, 190, 194, 197–199, 201, 203–204, 207"
+},
+{
+"lvl": 2,
+"term": "aidiacht thaispeántach",
+"main": false,
+"pages": "67"
+},
+{
+"lvl": 2,
+"term": "ainmneach",
+"main": false,
+"pages": "58–59, 61–65, 155"
+},
+{
+"lvl": 2,
+"term": "an chéad díochlaonadh",
+"main": false,
+"pages": "60–62, 64–65"
+},
+{
+"lvl": 2,
+"term": "an dara díochlaonadh",
+"main": false,
+"pages": "63–65"
+},
+{
+"lvl": 2,
+"term": "an tríú díochlaonadh",
+"main": false,
+"pages": "63–65"
+},
+{
+"lvl": 2,
+"term": "baininscneach",
+"main": false,
+"pages": "57–59, 61–66"
+},
+{
+"lvl": 2,
+"term": "breischéim",
+"main": false,
+"pages": "66, 114"
+},
+{
+"lvl": 2,
+"term": "coimriú",
+"main": false,
+"pages": "62–63"
+},
+{
+"lvl": 2,
+"term": "consan caol",
+"main": false,
+"pages": "58, 60, 62"
+},
+{
+"lvl": 2,
+"term": "consan leathan",
+"main": false,
+"pages": "58, 60, 62, 149"
+},
+{
+"lvl": 2,
+"term": "Córas an tSéimhithe",
+"main": false,
+"pages": "15–18, 57, 183, 200"
+},
+{
+"lvl": 2,
+"term": "dobhriathra",
+"main": false,
+"pages": "59, 108, 116, 118, 120"
+},
+{
+"lvl": 2,
+"term": "firinscneach",
+"main": false,
+"pages": "57–61, 63–65"
+},
+{
+"lvl": 2,
+"term": "foirmeacha neamhrialta",
+"main": false,
+"pages": "66"
+},
+{
+"lvl": 2,
+"term": "gairmeach",
+"main": false,
+"pages": "57, 59, 61, 182–183"
+},
+{
+"lvl": 2,
+"term": "ginideach",
+"main": false,
+"pages": "57–65, 149–150, 158"
+},
+{
+"lvl": 2,
+"term": "inscne",
+"main": false,
+"pages": "57–58, 147–148, 151–152"
+},
+{
+"lvl": 2,
+"term": "iolra",
+"main": false,
+"pages": "58–59, 62–63, 65, 148, 158"
+},
+{
+"lvl": 2,
+"term": "mír/réimír threise",
+"main": false,
+"pages": "60"
+},
+{
+"lvl": 2,
+"term": "séimhiú",
+"main": false,
+"pages": "57–60, 67, 147–149, 152, 155, 182–185"
+},
+{
+"lvl": 2,
+"term": "tuiseal",
+"main": false,
+"pages": "57–59, 62–65"
+},
+{
+"lvl": 2,
+"term": "uatha",
+"main": false,
+"pages": "57–64, 148, 155, 182–183"
+},
+{
+"lvl": 2,
+"term": "uimhir",
+"main": false,
+"pages": "147–153, 155–156, 158–159, 163, 183"
+},
+{
+"lvl": 2,
+"term": "urú",
+"main": false,
+"pages": "190"
+},
+{
+"lvl": 0,
+"term": "ainm briathartha",
+"main": true,
+"pages": "7, 11, 45–51, 54–56, 100–106, 118, 135, 137, 155–156, 158, 173–174, 177, 181, 204–205"
+},
+{
+"lvl": 2,
+"term": "an chéad réimniú",
+"main": false,
+"pages": "100"
+},
+{
+"lvl": 2,
+"term": "an dara réimniú",
+"main": false,
+"pages": "101"
+},
+{
+"lvl": 2,
+"term": "díochlaonadh",
+"main": false,
+"pages": "102–105"
+},
+{
+"lvl": 2,
+"term": "feidhm aidiachta",
+"main": false,
+"pages": "105"
+},
+{
+"lvl": 2,
+"term": "feidhm ainmfhocail",
+"main": false,
+"pages": "46, 105"
+},
+{
+"lvl": 2,
+"term": "ginideach",
+"main": false,
+"pages": "102–105"
+},
+{
+"lvl": 2,
+"term": "iolra",
+"main": false,
+"pages": "106"
+},
+{
+"lvl": 0,
+"term": "ainmfhocal",
+"main": true,
+"pages": "1, 3–7, 10–36, 37–56, 114, 171–182, 188–191"
+},
+{
+"lvl": 2,
+"term": "ainm dílis",
+"main": false,
+"pages": "2, 37–38, 44, 174"
+},
+{
+"lvl": 2,
+"term": "ainmfhocail neamhrialta",
+"main": false,
+"pages": "20, 22, 36"
+},
+{
+"lvl": 2,
+"term": "ainmneacha ceana",
+"main": false,
+"pages": "25, 59"
+},
+{
+"lvl": 2,
+"term": "an ceathrú díochlaonadh",
+"main": false,
+"pages": "20, 22, 24, 34–35"
+},
+{
+"lvl": 2,
+"term": "an chéad díochlaonadh",
+"main": false,
+"pages": "20–21, 24–27"
+},
+{
+"lvl": 2,
+"term": "an cúigiú díochlaonadh",
+"main": false,
+"pages": "20, 22, 34–35"
+},
+{
+"lvl": 2,
+"term": "an dara díochlaonadh",
+"main": false,
+"pages": "20, 24, 27–29"
+},
+{
+"lvl": 2,
+"term": "an tríú díochlaonadh",
+"main": false,
+"pages": "20, 22, 24, 30–32"
+},
+{
+"lvl": 2,
+"term": "baininscneach",
+"main": false,
+"pages": "3, 6, 8–10, 12–18, 24, 27, 31–32, 34–35, 57–59, 132, 150, 171, 175–178, 182–183, 188, 193, 197, 199–200"
+},
+{
+"lvl": 2,
+"term": "blianta",
+"main": false,
+"pages": "39"
+},
+{
+"lvl": 2,
+"term": "caolú",
+"main": false,
+"pages": "22, 25, 27–28"
+},
+{
+"lvl": 2,
+"term": "cinnte",
+"main": false,
+"pages": "1, 37–48, 54, 175, 180– 181, 197"
+},
+{
+"lvl": 2,
+"term": "coimriú",
+"main": false,
+"pages": "21, 23, 28, 31, 35"
+},
+{
+"lvl": 2,
+"term": "comhfhocal",
+"main": false,
+"pages": "23, 182, 197"
+},
+{
+"lvl": 2,
+"term": "éiginnte",
+"main": false,
+"pages": "37, 39–40, 45–56, 171, 175–177, 179–180"
+},
+{
+"lvl": 2,
+"term": "firinscneach",
+"main": false,
+"pages": "4, 6, 8–10, 12–18, 24–25, 31–32, 35, 42–43, 57–60, 64–65, 150–151, 154, 157, 160, 162, 171, 183–184, 188, 192, 197–200, 217"
+},
+{
+"lvl": 2,
+"term": "lagiolraí",
+"main": false,
+"pages": "20–22, 25, 27–30, 32"
+},
+{
+"lvl": 2,
+"term": "iolra",
+"main": false,
+"pages": "4, 13–15, 19–36, 152, 156–158, 160"
+},
+{
+"lvl": 2,
+"term": "leathnú",
+"main": false,
+"pages": "21, 23, 28–31, 35"
+},
+{
+"lvl": 2,
+"term": "malartú",
+"main": false,
+"pages": "21, 28, 31"
+},
+{
+"lvl": 2,
+"term": "séimhiú",
+"main": false,
+"pages": "6, 8, 10, 12, 15–19, 23, 49, 156–158, 171–182"
+},
+{
+"lvl": 2,
+"term": "tréaniolraí",
+"main": false,
+"pages": "20, 25–26, 28–35"
+},
+{
+"lvl": 0,
+"term": "ainmfhocal san iolra a",
+"main": false,
+"pages": ""
+},
+{
+"lvl": 0,
+"term": "chríochnaíonn ar chonsan caol",
+"main": true,
+"pages": "58, 171, 179–180, 183, 197–198"
+},
+{
+"lvl": 0,
+"term": "ainmneach",
+"main": true,
+"pages": "6, 7, 150, 156, 158–160, 182–184, 198"
+},
+{
+"lvl": 2,
+"term": "ainmneach iolra",
+"main": false,
+"pages": "13, 21, 24–29, 59, 146, 155, 183, 193, 198, 200"
+},
+{
+"lvl": 2,
+"term": "ainmneach uatha",
+"main": false,
+"pages": "19, 21, 24–32, 34–35, 59, 61, 146, 151, 155, 171, 192, 197–198, 200"
+},
+{
+"lvl": 0,
+"term": "ainmneach in ionad an",
+"main": false,
+"pages": ""
+},
+{
+"lvl": 0,
+"term": "ghinidigh",
+"main": true,
+"pages": "44–56"
+},
+{
+"lvl": 2,
+"term": "achoimre",
+"main": false,
+"pages": "54–56"
+},
+{
+"lvl": 2,
+"term": "aidiacht cháilíochta",
+"main": false,
+"pages": "51–53"
+},
+{
+"lvl": 2,
+"term": "aidiacht éiginnte",
+"main": false,
+"pages": "51–52"
+},
+{
+"lvl": 2,
+"term": "ainm briathartha",
+"main": false,
+"pages": "45–51, 54–56"
+},
+{
+"lvl": 2,
+"term": "ainm cláir",
+"main": false,
+"pages": "46, 54"
+},
+{
+"lvl": 2,
+"term": "ainm comhlachta",
+"main": false,
+"pages": "46, 54"
+},
+{
+"lvl": 2,
+"term": "ainm cumainn",
+"main": false,
+"pages": "46, 54"
+},
+{
+"lvl": 2,
+"term": "ainmfhocal cinnte",
+"main": false,
+"pages": "44–46, 48, 54"
+},
+{
+"lvl": 2,
+"term": "ainmfhocal éiginnte cáilithe",
+"main": false,
+"pages": "50–54, 56"
+},
+{
+"lvl": 2,
+"term": "ainmfhocal i gcáil aidiachta",
+"main": false,
+"pages": "38, 51–53"
+},
+{
+"lvl": 2,
+"term": "cáilitheoir",
+"main": false,
+"pages": "50–54, 56"
+},
+{
+"lvl": 2,
+"term": "cainníocht chinnte",
+"main": false,
+"pages": "49–56"
+},
+{
+"lvl": 2,
+"term": "cainníocht éiginnte",
+"main": false,
+"pages": "50, 53, 56"
+},
+{
+"lvl": 2,
+"term": "chun",
+"main": false,
+"pages": "45–48, 55"
+},
+{
+"lvl": 2,
+"term": "clásal coibhneasta",
+"main": false,
+"pages": "51–52"
+},
+{
+"lvl": 2,
+"term": "frásaí ilfhoclacha áirithe",
+"main": false,
+"pages": "49"
+},
+{
+"lvl": 2,
+"term": "ginideach rannaíoch",
+"main": false,
+"pages": "46, 54"
+},
+{
+"lvl": 2,
+"term": "réamhfhocal comhshuite",
+"main": false,
+"pages": "48, 50, 52–56"
+},
+{
+"lvl": 2,
+"term": "réimír threise",
+"main": false,
+"pages": "51"
+},
+{
+"lvl": 0,
+"term": "an t-alt",
+"main": true,
+"pages": "1–18, 37–39, 42–46, 54, 57, 139, 148–152, 154–158, 160–162, 171, 188, 219"
+},
+{
+"lvl": 2,
+"term": "aibhneacha",
+"main": false,
+"pages": "3, 38"
+},
+{
+"lvl": 2,
+"term": "ainmfhocal cinnte",
+"main": false,
+"pages": "1, 39, 42"
+},
+{
+"lvl": 2,
+"term": "bailte",
+"main": false,
+"pages": "3"
+},
+{
+"lvl": 2,
+"term": "brí choincheapúil",
+"main": false,
+"pages": "4"
+},
+{
+"lvl": 2,
+"term": "brí theibí",
+"main": false,
+"pages": "4"
+},
+{
+"lvl": 2,
+"term": "dátaí",
+"main": false,
+"pages": "3, 39"
+},
+{
+"lvl": 2,
+"term": "féilte",
+"main": false,
+"pages": "2, 39"
+},
+{
+"lvl": 2,
+"term": "foirm",
+"main": false,
+"pages": "1, 6, 12–15"
+},
+{
+"lvl": 2,
+"term": "laethanta na seachtaine",
+"main": false,
+"pages": "2, 181"
+},
+{
+"lvl": 2,
+"term": "míonna na bliana",
+"main": false,
+"pages": "2"
+},
+{
+"lvl": 2,
+"term": "paidreacha",
+"main": false,
+"pages": "4"
+},
+{
+"lvl": 2,
+"term": "réigiúin",
+"main": false,
+"pages": "3–4"
+},
+{
+"lvl": 2,
+"term": "roisc chatha",
+"main": false,
+"pages": "4"
+},
+{
+"lvl": 2,
+"term": "sléibhte",
+"main": false,
+"pages": "3"
+},
+{
+"lvl": 2,
+"term": "teangacha",
+"main": false,
+"pages": "5"
+},
+{
+"lvl": 2,
+"term": "teideal duine",
+"main": false,
+"pages": "2"
+},
+{
+"lvl": 2,
+"term": "teidil oifige",
+"main": false,
+"pages": "1"
+},
+{
+"lvl": 2,
+"term": "teidil ranna rialtais",
+"main": false,
+"pages": "1"
+},
+{
+"lvl": 2,
+"term": "tinnis",
+"main": false,
+"pages": "5"
+},
+{
+"lvl": 2,
+"term": "tíortha",
+"main": false,
+"pages": "3–4"
+},
+{
+"lvl": 2,
+"term": "úsáid dháileach",
+"main": false,
+"pages": "4"
+},
+{
+"lvl": 0,
+"term": "an chopail",
+"main": true,
+"pages": "113–130, 215"
+},
+{
+"lvl": 2,
+"term": "athruithe tosaigh",
+"main": false,
+"pages": "115, 124–125"
+},
+{
+"lvl": 2,
+"term": "clásal coibhneasta díreach",
+"main": false,
+"pages": "115, 122, 209"
+},
+{
+"lvl": 2,
+"term": "clásal coibhneasta indíreach",
+"main": false,
+"pages": "115, 123"
+},
+{
+"lvl": 2,
+"term": "cónaisc",
+"main": false,
+"pages": "127–128"
+},
+{
+"lvl": 2,
+"term": "dá",
+"main": false,
+"pages": "129"
+},
+{
+"lvl": 2,
+"term": "feidhmeanna",
+"main": false,
+"pages": "113–115"
+},
+{
+"lvl": 2,
+"term": "foirmeacha cumaisc",
+"main": false,
+"pages": "125–129, 216"
+},
+{
+"lvl": 2,
+"term": "foirmeacha simplí",
+"main": false,
+"pages": "115"
+},
+{
+"lvl": 2,
+"term": "forainmneach ceisteach",
+"main": false,
+"pages": "115, 125–126, 207"
+},
+{
+"lvl": 2,
+"term": "i ndiaidh ní",
+"main": false,
+"pages": "124–125, 194–196"
+},
+{
+"lvl": 2,
+"term": "má",
+"main": false,
+"pages": "128–129"
+},
+{
+"lvl": 2,
+"term": "modh foshuiteach",
+"main": false,
+"pages": "130"
+},
+{
+"lvl": 2,
+"term": "réamhfhocail",
+"main": false,
+"pages": "113–116, 118, 120, 126–127"
+},
+{
+"lvl": 2,
+"term": "séimhiú",
+"main": false,
+"pages": "116, 119, 125"
+},
+{
+"lvl": 0,
+"term": "an clásal coibhneasta",
+"main": true,
+"pages": "203–218"
+},
+{
+"lvl": 2,
+"term": "an fhoirm choibhneasta",
+"main": false,
+"pages": "214"
+},
+{
+"lvl": 2,
+"term": "an fhoirm neamhspleách",
+"main": false,
+"pages": "210, 213"
+},
+{
+"lvl": 2,
+"term": "an fhoirm spleách",
+"main": false,
+"pages": "213–214"
+},
+{
+"lvl": 2,
+"term": "an mhír choibhneasta",
+"main": false,
+"pages": "203, 210–213"
+},
+{
+"lvl": 2,
+"term": "clásal breischéime",
+"main": false,
+"pages": "209"
+},
+{
+"lvl": 2,
+"term": "clásal coibhneasta díreach",
+"main": false,
+"pages": "115, 122, 203–206, 208–210, 212–217"
+},
+{
+"lvl": 2,
+"term": "clásal coibhneasta indíreach",
+"main": false,
+"pages": "115, 123, 204–210, 212–215, 218"
+},
+{
+"lvl": 2,
+"term": "clásal idiraisnéiseach",
+"main": false,
+"pages": "208–209"
+},
+{
+"lvl": 2,
+"term": "dobhriathar",
+"main": false,
+"pages": "204–205, 208, 217"
+},
+{
+"lvl": 2,
+"term": "fochlásal",
+"main": false,
+"pages": "190, 203"
+},
+{
+"lvl": 2,
+"term": "foirmeacha cumaisc",
+"main": false,
+"pages": "211, 216"
+},
+{
+"lvl": 2,
+"term": "iartheachtaí",
+"main": false,
+"pages": "203, 205, 207"
+},
+{
+"lvl": 2,
+"term": "príomhchlásal",
+"main": false,
+"pages": "203, 205"
+},
+{
+"lvl": 2,
+"term": "réamhfhocail",
+"main": false,
+"pages": "205–207, 211, 216"
+},
+{
+"lvl": 2,
+"term": "réamhtheachtaí",
+"main": false,
+"pages": "203–208"
+},
+{
+"lvl": 0,
+"term": "athruithe tosaigh",
+"main": true,
+"pages": "115, 124–125, 133–134, 171–202"
+},
+{
+"lvl": 2,
+"term": "achoimre",
+"main": false,
+"pages": "197–202"
+},
+{
+"letter": "B"
+},
+{
+"lvl": 0,
+"term": "briathar",
+"main": true,
+"pages": "69–106, 213–214"
+},
+{
+"lvl": 2,
+"term": "aidiacht bhriathartha",
+"main": false,
+"pages": "67, 106"
+},
+{
+"lvl": 2,
+"term": "ainm briathartha",
+"main": false,
+"pages": "100–106"
+},
+{
+"lvl": 2,
+"term": "an chéad réimniú",
+"main": false,
+"pages": "69, 71–82, 100"
+},
+{
+"lvl": 2,
+"term": "an dara réimniú",
+"main": false,
+"pages": "69, 83–87, 101"
+},
+{
+"lvl": 2,
+"term": "an mhír dhiúltach",
+"main": false,
+"pages": "70"
+},
+{
+"lvl": 2,
+"term": "an modh foshuiteach",
+"main": false,
+"pages": "69–70, 88"
+},
+{
+"lvl": 2,
+"term": "coimriú",
+"main": false,
+"pages": "69, 76, 85, 87"
+},
+{
+"lvl": 2,
+"term": "fréamhacha aonsiollacha",
+"main": false,
+"pages": "69"
+},
+{
+"lvl": 2,
+"term": "fréamhacha ilsiollacha",
+"main": false,
+"pages": "69, 74–76, 85–87"
+},
+{
+"lvl": 2,
+"term": "má agus nuair",
+"main": false,
+"pages": "70"
+},
+{
+"lvl": 2,
+"term": "muid",
+"main": false,
+"pages": "70–71"
+},
+{
+"lvl": 2,
+"term": "ná",
+"main": false,
+"pages": "196"
+},
+{
+"lvl": 2,
+"term": "neamhrialta",
+"main": false,
+"pages": "88–99, 186, 210–212"
+},
+{
+"lvl": 2,
+"term": "neamhspleách",
+"main": false,
+"pages": "70, 72, 91, 93–95, 99, 186, 198, 210, 213–214"
+},
+{
+"lvl": 2,
+"term": "séimhiú",
+"main": false,
+"pages": "72, 186–187, 198, 210, 213–214"
+},
+{
+"lvl": 2,
+"term": "spleách",
+"main": false,
+"pages": "70, 72, 88, 91, 93–95, 99, 187, 191, 198–199, 213–214"
+},
+{
+"lvl": 2,
+"term": "urú",
+"main": false,
+"pages": "190–191, 199, 213"
+},
+{
+"letter": "C"
+},
+{
+"lvl": 0,
+"term": "consan caol",
+"main": true,
+"pages": "3, 23, 28–31, 34, 73, 179–180, 197"
+},
+{
+"lvl": 2,
+"term": "aidiacht",
+"main": false,
+"pages": "58"
+},
+{
+"lvl": 2,
+"term": "ainmneach iolra",
+"main": false,
+"pages": "21, 25, 27, 171, 183, 198"
+},
+{
+"lvl": 2,
+"term": "ginideach uatha",
+"main": false,
+"pages": "21, 24–25, 28, 60"
+},
+{
+"lvl": 0,
+"term": "consan inséimhithe",
+"main": true,
+"pages": "6, 12, 171"
+},
+{
+"lvl": 0,
+"term": "consan inuraithe",
+"main": true,
+"pages": "15, 188"
+},
+{
+"lvl": 0,
+"term": "cuspóireach",
+"main": true,
+"pages": "6, 13, 19, 24, 58–59"
+},
+{
+"letter": "D"
+},
+{
+"lvl": 0,
+"term": "de chuid",
+"main": true,
+"pages": "40–41"
+},
+{
+"lvl": 0,
+"term": "dobhriathar",
+"main": true,
+"pages": "107–111, 116, 120, 124–125, 195"
+},
+{
+"lvl": 2,
+"term": "aidiacht",
+"main": false,
+"pages": "59, 109"
+},
+{
+"lvl": 2,
+"term": "ainmfhocal",
+"main": false,
+"pages": "108"
+},
+{
+"lvl": 2,
+"term": "airde an chompáis",
+"main": false,
+"pages": "111"
+},
+{
+"lvl": 2,
+"term": "dobhriathar áite",
+"main": false,
+"pages": "107, 110"
+},
+{
+"lvl": 2,
+"term": "dobhriathar ama",
+"main": false,
+"pages": "2, 107, 109, 204, 208, 217"
+},
+{
+"lvl": 2,
+"term": "dobhriathar a úsáid go",
+"main": false,
+"pages": ""
+},
+{
+"lvl": 2,
+"term": "haidiachtach",
+"main": false,
+"pages": "108"
+},
+{
+"lvl": 2,
+"term": "dobhriathar breischéime",
+"main": false,
+"pages": "108"
+},
+{
+"lvl": 2,
+"term": "dobhriathar cainníochta",
+"main": false,
+"pages": "107"
+},
+{
+"lvl": 2,
+"term": "dobhriathar ceisteach",
+"main": false,
+"pages": "107"
+},
+{
+"lvl": 2,
+"term": "dobhriathar minicíochta",
+"main": false,
+"pages": "107, 109"
+},
+{
+"lvl": 2,
+"term": "dobhriathar modha",
+"main": false,
+"pages": "107, 109"
+},
+{
+"lvl": 2,
+"term": "dobhriathar treise",
+"main": false,
+"pages": "108"
+},
+{
+"lvl": 2,
+"term": "dobhriathar treo",
+"main": false,
+"pages": "107, 110"
+},
+{
+"lvl": 2,
+"term": "i gcúrsaí tomhais",
+"main": false,
+"pages": "108"
+},
+{
+"letter": "F"
+},
+{
+"lvl": 0,
+"term": "fleiscín",
+"main": true,
+"pages": "1, 23, 133, 138, 188, 192–193"
+},
+{
+"lvl": 0,
+"term": "forainmneach",
+"main": true,
+"pages": "131–140"
+},
+{
+"lvl": 2,
+"term": "aidiacht shealbhach",
+"main": false,
+"pages": "67, 133– 138, 140, 172, 184, 188, 190, 194, 198–199, 203–204, 207"
+},
+{
+"lvl": 2,
+"term": "arna",
+"main": false,
+"pages": "137"
+},
+{
+"lvl": 2,
+"term": "cuspóir ainm bhriathartha",
+"main": false,
+"pages": "118, 135"
+},
+{
+"lvl": 2,
+"term": "dhá",
+"main": false,
+"pages": "134"
+},
+{
+"lvl": 2,
+"term": "firinscneach uatha",
+"main": false,
+"pages": "42–43, 140"
+},
+{
+"lvl": 2,
+"term": "foirm threise",
+"main": false,
+"pages": "133"
+},
+{
+"lvl": 2,
+"term": "forainmneach ceisteach",
+"main": false,
+"pages": "107, 115, 125–126, 131, 139–140, 187, 194, 200, 207"
+},
+{
+"lvl": 2,
+"term": "forainmneach pearsanta",
+"main": false,
+"pages": "124, 126, 131–132, 140, 196, 201"
+},
+{
+"lvl": 2,
+"term": "forainmneach réamhfhoclach",
+"main": false,
+"pages": "52, 54, 114, 116, 118, 120, 138, 140, 205, 207, 216"
+},
+{
+"lvl": 2,
+"term": "forainmneach réamhthagrach",
+"main": false,
+"pages": "46, 55"
+},
+{
+"lvl": 2,
+"term": "forainmneach taispeántach",
+"main": false,
+"pages": "39, 67, 116, 118, 120, 140, 196, 198, 201"
+},
+{
+"lvl": 2,
+"term": "i gcumasc",
+"main": false,
+"pages": "125–126, 139–140"
+},
+{
+"lvl": 2,
+"term": "réamhfhocal",
+"main": false,
+"pages": "132, 135–137"
+},
+{
+"lvl": 2,
+"term": "thú",
+"main": false,
+"pages": "131"
+},
+{
+"letter": "G"
+},
+{
+"lvl": 0,
+"term": "gach <i>:</i>",
+"main": false,
+"pages": "37, 44, 161, 184, 218"
+},
+{
+"lvl": 0,
+"term": "gairmeach",
+"main": true,
+"pages": "38, 57–59, 64–65"
+},
+{
+"lvl": 2,
+"term": "an mhír ghairmeach",
+"main": false,
+"pages": "19, 172"
+},
+{
+"lvl": 2,
+"term": "gairmeach iolra",
+"main": false,
+"pages": "27"
+},
+{
+"lvl": 2,
+"term": "gairmeach uatha",
+"main": false,
+"pages": "25, 32, 61, 182–183"
+},
+{
+"lvl": 0,
+"term": "ginideach",
+"main": true,
+"pages": "3, 11–12, 15, 19–22, 24–56, 58–67, 102–105, 149–151, 154–160, 162–163, 171, 175–176, 178–181, 183, 193, 207"
+},
+{
+"lvl": 2,
+"term": "baininscneach",
+"main": false,
+"pages": "57, 61–65, 104–105, 150, 155, 175, 177, 193"
+},
+{
+"lvl": 2,
+"term": "cáilitheoir",
+"main": false,
+"pages": "50–54, 56"
+},
+{
+"lvl": 2,
+"term": "chun",
+"main": false,
+"pages": "11, 45–48, 55, 175"
+},
+{
+"lvl": 2,
+"term": "firinscneach",
+"main": false,
+"pages": "57, 60–61, 63–65, 102, 104, 150, 183–184"
+},
+{
+"lvl": 2,
+"term": "lagiolraí",
+"main": false,
+"pages": "20–21, 25, 27–30, 32, 59"
+},
+{
+"lvl": 2,
+"term": "tréaniolraí",
+"main": false,
+"pages": "20, 25–26, 28–37, 59"
+},
+{
+"lvl": 0,
+"term": "giorrúchán",
+"main": true,
+"pages": "41–43, 189"
+},
+{
+"lvl": 2,
+"term": "feidhm aidiachtach",
+"main": false,
+"pages": "43"
+},
+{
+"lvl": 2,
+"term": "gan an t-alt",
+"main": false,
+"pages": "42"
+},
+{
+"lvl": 2,
+"term": "iolra",
+"main": false,
+"pages": "43"
+},
+{
+"lvl": 2,
+"term": "leis an alt",
+"main": false,
+"pages": "42–43"
+},
+{
+"letter": "L"
+},
+{
+"lvl": 0,
+"term": "logainmneacha",
+"main": true,
+"pages": "3–4, 38, 189"
+},
+{
+"lvl": 2,
+"term": "aibhneacha",
+"main": false,
+"pages": "3, 38"
+},
+{
+"lvl": 2,
+"term": "bailte",
+"main": false,
+"pages": "3, 38"
+},
+{
+"lvl": 2,
+"term": "Éire",
+"main": false,
+"pages": "3, 35, 38"
+},
+{
+"lvl": 2,
+"term": "réigiúin",
+"main": false,
+"pages": "3–4"
+},
+{
+"lvl": 2,
+"term": "sléibhte",
+"main": false,
+"pages": "3, 38"
+},
+{
+"lvl": 2,
+"term": "tíortha",
+"main": false,
+"pages": "3–4"
+},
+{
+"lvl": 0,
+"term": "lúibíní",
+"main": true,
+"pages": "183"
+},
+{
+"letter": "R"
+},
+{
+"lvl": 0,
+"term": "réamhfhocal",
+"main": true,
+"pages": "40–41, 45, 91, 107, 113–114, 116, 118, 120, 132, 135, 148, 152, 164, 167, 171, 173, 175, 177, 189, 190, 193, 205–207, 216"
+},
+{
+"lvl": 2,
+"term": "fochlásal réamhfhoclach",
+"main": false,
+"pages": "40, 52"
+},
+{
+"lvl": 2,
+"term": "i gcumasc",
+"main": false,
+"pages": "7, 14, 126–127, 136–137, 188, 191, 206, 211, 216"
+},
+{
+"lvl": 2,
+"term": "réamhfhocal comhshuite",
+"main": false,
+"pages": "11, 48, 50, 52–56, 155–156, 158, 164, 167, 175, 205–207"
+},
+{
+"lvl": 2,
+"term": "séimhiú",
+"main": false,
+"pages": "184, 187, 197–198"
+},
+{
+"lvl": 2,
+"term": "urú",
+"main": false,
+"pages": "199"
+},
+{
+"letter": "S"
+},
+{
+"lvl": 0,
+"term": "séimhiú i ndiaidh ainmfhocal",
+"main": false,
+"pages": ""
+},
+{
+"lvl": 0,
+"term": "baininscneach",
+"main": true,
+"pages": "171, 175–178, 183"
+},
+{
+"lvl": 0,
+"term": "séimhiú i ndiaidh ainmfhocal",
+"main": false,
+"pages": ""
+},
+{
+"lvl": 0,
+"term": "san iolra a chríochnaíonn ar",
+"main": false,
+"pages": ""
+},
+{
+"lvl": 0,
+"term": "chonsan caol",
+"main": true,
+"pages": "171, 179–180, 183, 197–198"
+},
+{
+"lvl": 0,
+"term": "sloinnte",
+"main": true,
+"pages": "181, 194, 197, 200"
+},
+{
+"letter": "T"
+},
+{
+"lvl": 0,
+"term": "tabharthach",
+"main": true,
+"pages": "6–10, 14–19, 24, 28, 57–59, 64–65, 155–156, 160, 171, 182–183, 188, 190, 193, 197–200, 219"
+},
+{
+"lvl": 2,
+"term": "an Córas Lárnach",
+"main": false,
+"pages": "8–10, 15, 171, 219"
+},
+{
+"lvl": 2,
+"term": "Córas an tSéimhithe",
+"main": false,
+"pages": "15–18, 57–58, 64, 171, 183, 198, 200, 219"
+},
+{
+"lvl": 2,
+"term": "tabharthach rannaíoch",
+"main": false,
+"pages": "46, 50, 54"
+},
+{
+"letter": "U"
+},
+{
+"lvl": 0,
+"term": "uimhir",
+"main": true,
+"pages": "141–170"
+},
+{
+"lvl": 2,
+"term": "achoimre",
+"main": false,
+"pages": "169–170"
+},
+{
+"lvl": 2,
+"term": "aidiacht",
+"main": false,
+"pages": "147–152, 155–156, 158–161, 163"
+},
+{
+"lvl": 2,
+"term": "an t-alt",
+"main": false,
+"pages": "148–152, 154–158, 160–162"
+},
+{
+"lvl": 2,
+"term": "bunuimhir",
+"main": false,
+"pages": "141, 144–154, 157– 161, 164, 166, 169–170, 172–173, 188, 200"
+},
+{
+"lvl": 0,
+"term": "codán",
+"main": false,
+"pages": "141, 163–168, 219"
+},
+{
+"lvl": 0,
+"term": "córas seanbhunaithe",
+"main": false,
+"pages": "141, 152–153, 161, 170, 219"
+},
+{
+"lvl": 0,
+"term": "córas simplithe",
+"main": false,
+"pages": "141, 152–153, 160, 170, 173, 183, 189, 219"
+},
+{
+"lvl": 0,
+"term": "déag",
+"main": false,
+"pages": "145–147, 149–150, 161–162, 185, 198"
+},
+{
+"lvl": 0,
+"term": "deicheanna",
+"main": false,
+"pages": "142–143, 146, 151–152, 164–166"
+},
+{
+"lvl": 0,
+"term": "figiúirí",
+"main": false,
+"pages": "142, 151–153, 159, 163, 168, 170, 189"
+},
+{
+"lvl": 0,
+"term": "ginideach",
+"main": false,
+"pages": "149–151, 154–159, 162–163"
+},
+{
+"lvl": 0,
+"term": "leaganacha iolra",
+"main": false,
+"pages": "146–150, 152, 173, 193"
+},
+{
+"lvl": 0,
+"term": "maoluimhir",
+"main": false,
+"pages": "141–144, 152, 162–165, 167–168"
+},
+{
+"lvl": 0,
+"term": "orduimhir",
+"main": false,
+"pages": "141, 160–166, 169– 170, 172, 184–185, 192–193, 200"
+},
+{
+"lvl": 0,
+"term": "séimhiú",
+"main": false,
+"pages": "145, 147–149, 152, 155–156, 158, 160, 162"
+},
+{
+"lvl": 0,
+"term": "uimhir dheachúlach",
+"main": false,
+"pages": "141, 168"
+},
+{
+"lvl": 0,
+"term": "uimhir phearsanta",
+"main": false,
+"pages": "141, 154–160, 169–170, 192"
+},
+{
+"lvl": 0,
+"term": "urú",
+"main": false,
+"pages": "145–146, 150, 160, 163"
+}
+]

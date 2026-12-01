@@ -1,0 +1,26 @@
+### PDF page 256 | original page 228
+        <b>An tagairt    An téacs mar a bhí                         An téacs leasaithe</b>
+                      Cuirtear an aidiacht san uimhir iolra      Cuirtear an aidiacht san uimhir iolra i ndiaidh
+        <b>9.3.4(b)</b>
+                      i ndiaidh an leagain iolra. Séimhítear     an leagain iolra ach ní chuirtear séimhiú ar an
+                      an aidiacht i ndiaidh na leaganacha        aidiacht sa chás go gcríochnaíonn an leagan iolra
+                      iolra <i>cinn</i> agus <i>fichid</i> ach ní chuirtear    sin ar ghuta. Séimhítear an aidiacht i ndiaidh
+                      séimhiú ar an aidiacht sa chás go          <i>cinn</i> agus <i>fichid</i>.
+                      gcríochnaíonn an leagan iolra sin ar
+                      ghuta.
+
+                      féach 9.3.2):                              féach 9.3.2, agus i gcás an fhocail <i>cent</i>, e.g., <i>dhá</i>
+        <b>10.2.4(c)</b>
+                                                                 <i>cent</i>; <i>cúig cent</i>):
+
+                      ...<i>ar bhád</i>, <i>ar dhaoine</i>..                   ...<i>ar bhád</i>, <i>ar chlé</i>, <i>ar dheis</i>, <i>ar dhaoine</i>..
+        <b>10.2.5(b)</b>
+                      go n-uraítear an briathar <i>faigh</i> sa leagan   go n-uraítear an briathar <i>faigh</i> sa leagan spleách
+        <b>10.4.2(a)</b>
+                      spleách san aimsir chaite, san aimsir      san aimsir chaite, san aimsir fháistineach agus sa
+                      ghnáthchaite, san aimsir fháistineach      mhodh coinníollach…
+                      agus sa mhodh coinníollach…
+
+                      ar an ainmfhocal <i>euro</i>, e.g., <i>seacht euro</i>;   ar na hainmfhocail <i>euro</i> agus <i>cent</i>, e.g., <i>seacht</i>
+        <b>10.6.3</b>
+                      <i>naoi euro</i>.                                 <i>euro</i>; <i>naoi euro</i>; <i>deich cent</i>.

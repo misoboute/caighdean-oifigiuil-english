@@ -1,0 +1,13 @@
+{
+  "name": "caighdean-oifigiuil-english",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Build scripts for the unofficial English translation of Gramadach na Gaeilge – An Caighdeán Oifigiúil (2017)",
+  "scripts": {
+    "build": "scripts/make.sh",
+    "build:publish": "scripts/make.sh --publish"
+  },
+  "dependencies": {
+    "docx": "^9.8.1"
+  }
+}

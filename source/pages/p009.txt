@@ -1,0 +1,36 @@
+### PDF page 9 | original page ix
+ <b>An Caighdeán Oifigiúil</b>
+
+ <b>CLÁR NA dTÁBLAÍ</b>
+
+    <b>Caibidil 1       An tAlt</b>
+    <b>An Tagairt       An Teideal                                                                    lch</b>
+    <b>1A</b>               An Tuiseal Ainmneach agus an Tuiseal Cuspóireach Uatha                        <b>6</b>
+    <b>1B</b>               An Tuiseal Tabharthach Uatha – An Córas Lárnach – Ainmfhocail dar             <b>8</b>
+                     tús Consan seachas <i>d</i>, <i>t</i> agus <i>s</i>
+    <b>1C</b>               An Tuiseal Tabharthach Uatha – An Córas Lárnach – Ainmfhocail dar tús <i>s</i>       <b>9</b>
+    <b>1D</b>               An Tuiseal Tabharthach Uatha – An Córas Lárnach – Ainmfhocail dar tús Guta    <b>10</b>
+    <b>1E</b>               An Tuiseal Tabharthach Uatha – An Córas Lárnach – Ainmfhocail dar tús <i>d</i>       <b>10</b>
+                     agus <i>t</i>
+    <b>1F</b>               An Tuiseal Ginideach Uatha                                                    <b>12</b>
+    <b>1G</b>               An Tuiseal Ainmneach Iolra agus an Tuiseal Cuspóireach Iolra                  <b>13</b>
+    <b>1H</b>               An Tuiseal Tabharthach Iolra                                                  <b>14</b>
+    <b>1I</b>               An Tuiseal Ginideach Uatha                                                    <b>15</b>
+    <b>1J</b>               An Tuiseal Tabharthach Uatha – Córas an tSéimhithe – Ainmfhocail dar tús      <b>16</b>
+                     Consan seachas <i>d</i>, <i>t</i> agus <i>s</i>
+    <b>1K</b>               An Tuiseal Tabharthach Uatha – Córas an tSéimhithe – Ainmfhocail dar tús <i>s</i>    <b>17</b>
+    <b>1L</b>               An Tuiseal Tabharthach Uatha – Córas an tSéimhithe – Ainmfhocail dar tús      <b>18</b>
+                     Guta
+    <b>1M</b>               An Tuiseal Tabharthach Uatha – Córas an tSéimhithe – Ainmfhocail dar tús <i>d</i>    <b>18</b>
+                     agus <i>t</i>
+
+    <b>Caibidil 2       An tAinmfhocal</b>
+    <b>An Tagairt       An Teideal                                                                    lch</b>
+    <b>2A</b>               Samplaí de Thréaniolraí                                                       <b>20</b>
+    <b>2B</b>               An Chéad Díochlaonadh – Lagiolraí                                             <b>21</b>
+    <b>2C</b>               An Dara Díochlaonadh – Lagiolraí                                              <b>21</b>
+    <b>2D</b>               Lagiolraí Eile – Samplaí                                                      <b>22</b>
+    <b>2E</b>               Gearrléiriú ar na Díochlaontaí                                                <b>24</b>
+    <b>2F</b>               Tréaniolraí sa Chéad Díochlaonadh – Samplaí                                   <b>26</b>
+    <b>2G</b>               Lagiolraí sa Chéad Díochlaonadh – Samplaí                                     <b>27</b>
+    <b>2H</b>               Tréaniolraí sa Dara Díochlaonadh – Samplaí                                    <b>28</b>

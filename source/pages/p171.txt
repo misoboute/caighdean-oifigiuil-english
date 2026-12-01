@@ -1,0 +1,50 @@
+### PDF page 171 | original page 143
+ <b>9.2.2     Na Maoluimhreacha 100+</b>
+
+           (a) Is ainmfhocail iad na huimhreacha <i>céad</i>, <i>míle</i>, <i>milliún</i>, <i>billiún</i>, etc. Dá bhrí sin, is é córas na
+                mbunuimhreacha a úsáidtear má tá na huimhreacha 2–19 roimh shraith náideanna a fhreagraíonn
+                do <i>céad</i>, <i>míle</i>, <i>milliún</i>, <i>billiún</i>, etc., e.g., <i>ceithre chéad</i>; <i>dhá chéad míle</i>; <i>naoi milliún déag</i>; <i>dhá bhilliún</i>;
+                <i>ocht mbilliún</i> (féach 9.3 An Bhunuimhir).
+
+           (b) Ní dhéantar athrú tosaigh ar an ainmfhocal i ndiaidh na ndeicheanna, e.g., <i>fiche míle</i>; <i>tríocha milliún</i>;
+                etc.
+
+                                 <b>NA MAOLUIMHREACHA – NA DEICHEANNA</b>
+
+   100                        céad                      200                        dhá chéad
+
+   1,000                      míle                      4,000                      ceithre mhíle
+
+   1,000,000                  milliún                   5,000,000                  cúig mhilliún
+
+   1,000,000,000              billiún                   17,000,000,000             seacht mbilliún déag
+
+ <b>Tábla 9C</b> Na Maoluimhreacha – Na Deicheanna
+
+                                   <b>NA MAOLUIMHREACHA 100–9,999</b>
+
+   103       céad a trí                                 1,001     míle a haon
+
+   115       céad a cúig déag                           1,126     míle, céad fiche a sé
+
+   120       céad fiche                                 1,230     míle, dhá chéad tríocha
+
+   181       céad ochtó a haon                          2,915     dhá mhíle, naoi gcéad a cúig déag
+
+   273       dhá chéad seachtó a trí                    3,824     trí mhíle, ocht gcéad fiche a ceathair
+
+   355       trí chéad caoga a cúig                     4,733     ceithre mhíle, seacht gcéad tríocha a trí
+
+   446       ceithre chéad daichead a sé                5,642     cúig mhíle, sé chéad daichead a dó
+
+   519       cúig chéad a naoi déag                     6,551     sé mhíle, cúig chéad caoga a haon
+
+   657       sé chéad caoga a seacht                    7,460     seacht míle, ceithre chéad seasca
+
+   734       seacht gcéad tríocha a ceathair            8,379     ocht míle, trí chéad seachtó a naoi
+
+   818       ocht gcéad a hocht déag                    9,288     naoi míle, dhá chéad ochtó a hocht
+
+   999       naoi gcéad nócha a naoi                    9,999     naoi míle, naoi gcéad nócha a naoi
+
+ <b>Tábla 9D</b> Na Maoluimhreacha 100–9,999

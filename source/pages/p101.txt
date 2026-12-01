@@ -1,0 +1,42 @@
+### PDF page 101 | original page 73
+           (a) Is ar an gcuma chéanna le <i>mol</i> a réimnítear briathra rialta ó fhréamhacha aonsiollacha a chríochnaíonn
+                ar chonsan leathan, agus is ar an gcuma chéanna le <i>bris</i> a réimnítear briathra rialta ó fhréamhacha
+                aonsiollacha a chríochnaíonn ar chonsan caol.
+
+           (b) Má ghabhann fréamh a chríochnaíonn ar <i>-t</i> nó <i>-th</i> (e.g., <i>at</i>, <i>loit</i>, <i>caith</i>, <i>leath</i>) foirceann dar tús <i>-t-</i> (e.g.,
+                <i>-tar</i>/<i>-tear</i>, <i>-taí</i>/<i>-tí</i>, <i>-tá</i>/<i>-teá</i>, <i>-ta</i>/<i>-te</i>), déantar <i>-t-</i> den <i>-t(h)t-</i>:
+
+                                       <b>Críochnaíonn ar <i>-t(h)</i> leathan      Críochnaíonn ar <i>-t(h)</i> caol</b>
+
+                                       <b>-t(h) + t-       -t-               -t(h) + t-        -t-</b>
+
+   <b>An Aimsir Láithreach</b>                at + tar         atar              loit + tear       loitear
+
+                                       leath + tar      leatar            caith + tear      caitear
+
+   <b>An Aimsir Ghnáthchaite</b>              d’at + taí       d’ataí            loit + tí         loití
+
+                                       leath + taí      leataí            caith + tí        chaití
+
+   <b>An Aidiacht Bhriathartha</b>            at + ta          ata               loit + te         loite
+
+                                       leath + ta       leata             caith + te        caite
+
+           (c) Má ghabhann fréamh a chríochnaíonn ar <i>-bh</i> nó <i>-mh</i> (e.g., <i>gabh</i>, <i>ríomh</i>) foirceann dar tús <i>-th-</i> (e.g.,
+                <i>-tha</i> san aidiacht bhriathartha), déantar <i>-f-</i> den <i>-bhth-</i> nó den <i>-mhth-</i>:
+
+                                       <b>Críochnaíonn ar <i>-bh</i></b>                <b>Críochnaíonn ar <i>-mh</i></b>
+
+                                       <b>-bh + th-        -f-               -mh + th-         -f-</b>
+
+   An Aidiacht <b>Bhriathartha</b>            gabh + tha       gafa              ríomh + tha       ríofa
+
+                                       scríobh + tha    scríofa           promh + tha       profa
+
+           (d) Coinnítear <i>-bh</i>, <i>-mh</i> agus <i>-th</i> roimh <i>-f-</i>, e.g., <i>scríobhfaí</i>, <i>ríomhfá</i>, <i>chaithfeá</i>:
+
+                            <b>Críochnaíonn ar <i>-bh</i></b>        <b>Críochnaíonn ar <i>-mh</i></b>        <b>Críochnaíonn ar <i>-th</i></b>
+
+                            <b>-bh + f-      -bhf-        -mh + f-      -mhf-        -th + f-      -thf-</b>
+
+   <b>An Modh Coinníollach</b>     scríobh + fá   scríobhfá   ríomh + fá    ríomhfá      chaith + fí   chaithfí

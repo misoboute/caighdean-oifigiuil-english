@@ -1,0 +1,31 @@
+# Progress (update after each chunk)
+- [x] 00_front.html: title, translator's note, <toc/>, <tablelist/>, prefaces, committee, abbreviations/terms (PDF 1-28)
+- [x] 01_ch01.html: Chapter 1 (orig 1-18, PDF 29-46), tables 1A-1M
+- [x] pipeline works (make.sh); draft of ch1 sent to user
+- next: Chapter 2 from PDF p47 (orig p19)
+- [x] 02a/02b: Chapter 2 complete (orig 19-36). 03a: Chapter 3 orig 37-43 (PDF 65-71). next: PDF 72 (orig 44, 3.3)
+- [x] 03b/03c: Chapter 3 complete (orig 44-56). next: Chapter 4 PDF 85 (orig 57)
+- [x] 04a: Chapter 4 orig 57-64. next PDF 93 (orig 65)
+- [x] 04b: Chapter 4 complete. next Chapter 5 PDF 97 (orig 69)
+- [x] 05a: Chapter 5 orig 69-76 (tables 5A-5E). next PDF 105 (orig 77)
+- [x] 05b/05c: Chapter 5 orig 77-99 (tables 5F-5X). next PDF 128 (orig 100, 5.5 verbal noun)
+- [x] 05d: Chapter 5 complete (orig 100-106, tables 5Y-5FF). next Chapter 6 PDF 135 (orig 107)
+- [x] 06: Chapter 6 complete (compass image assets/compass-139.png). next Chapter 7 PDF 141 (orig 113)
+- [x] 07a: Chapter 7 orig 113-118 (7A-7C). next PDF 147 (orig 119)
+- [x] 07b: Chapter 7 orig 119-123 (7D-7K). next PDF 152 (orig 124, 7.2.5)
+- [x] 07c: Chapter 7 orig 124-127 (7L-7Q). next PDF 156 (orig 128)
+- [x] 07d: Chapter 7 complete (7R-7V). next Chapter 8 PDF 159 (orig 131)
+- [x] 08: Chapter 8 complete (8A-8F). next Chapter 9 PDF 169 (orig 141)
+- [x] 09a: Ch9 orig 141-150 (9A-9L). next PDF 179 (orig 151)
+- [x] 09b: Ch9 orig 151-159 (9M-9U). next 9.4.4 on PDF 187 (orig 159), then PDF 188
+- [x] 09c: Ch9 orig 159-163 (9V-9X, 9.4.4-9.5.6). next 9.6 on PDF 191 (orig 163)
+- [x] 09d: Chapter 9 complete (9Y-9FF). next Chapter 10 PDF 199 (orig 171)
+- [x] 10a: Ch10 orig 171-178 (10.1-10.2.7). next PDF 207 (orig 179)
+- [x] 10b: Ch10 orig 179-184 (10.2.8-10.3.2). next PDF 213 (orig 185)
+- [x] 10c: Ch10 orig 185-189 (10.3.3-10.6.4). next PDF 218 (orig 190)
+- [x] 10d: Ch10 orig 190-193 (10.6.5-10.11.3). next PDF 222 (orig 194)
+- [x] 10e: Chapter 10 complete (10A-10F). next Chapter 11 PDF 231 (orig 203)
+- [x] 11a: Ch11 orig 203-208 (11.1-11.4.2). next PDF 237 (orig 209)
+- [x] 11b: Chapter 11 complete (11A-11G). next back matter PDF 247+ (Table of Options, Index, errata)
+- [x] 12/13/14: Table of Options, Index (re-sorted EN), Corrections written. next: full build + QA
+- [x] QA done (coverage 149/149 tables, all sections; docx validates; 204 pp). Delivered.

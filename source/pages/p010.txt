@@ -1,0 +1,34 @@
+### PDF page 10 | original page x
+        <b>2I</b>              Lagiolraí sa Dara Díochlaonadh – Samplaí                                      <b>29</b>
+        <b>2J</b>              Tréaniolraí sa Tríú Díochlaonadh – Samplaí                                    <b>31</b>
+        <b>2K</b>              Lagiolraí sa Tríú Díochlaonadh – Samplaí                                      <b>32</b>
+        <b>2L</b>              Tréaniolraí sa Cheathrú Díochlaonadh – Samplaí                                <b>33</b>
+        <b>2M</b>              Tréaniolraí sa Chúigiú Díochlaonadh – Samplaí                                 <b>35</b>
+        <b>2N</b>              Ainmfhocail Neamhrialta – Samplaí                                             <b>36</b>
+
+                        <b>Ainmfhocail Chinnte agus Éiginnte, Giorrúcháin agus Foirm</b>
+        <b>Caibidil 3</b>
+                        <b>an Ainmnigh in ionad an Ghinidigh</b>
+
+        <b>An Tagairt      An Teideal                                                                    lch</b>
+        <b>3A</b>              Foirm an Ainmnigh in ionad an Ghinidigh – Ainmfhocal nó Abairtín Cinnte nó    <b>45</b>
+                        Éiginnte á cheangal ag an Réamhfhocal <i>a</i> le hAinm Briathartha
+        <b>3B</b>              Cáilitheoirí – Ainmfhocal Éiginnte atá faoi réir ag Ainm Briathartha          <b>51</b>
+                        a bhfuil <i>ag</i> nó <i>do</i> (nó <i>a</i> as <i>do</i>) roimhe
+        <b>3C</b>              Cáilitheoirí – Ainmfhocal Éiginnte atá faoi réir ag Réamhfhocal Comhshuite    <b>52</b>
+        <b>3D</b>              Cáilitheoirí – Ainmfhocal Éiginnte atá faoi réir ag Cainníocht Éiginnte       <b>53</b>
+        <b>3E</b>              Foirm an Ghinidigh – Ainmfhocal + Ainmfhocal Éiginnte + Cáilitheoir           <b>53</b>
+        <b>3F</b>              Foirm an Ghinidigh – Ainmfhocal Éiginnte atá faoi réir ag Réamhfhocal         <b>54</b>
+                        Comhshuite
+        <b>3G</b>              Achoimre ar na Cásanna ina n-úsáidtear Foirm an Ainmnigh in ionad an          <b>54</b>
+                        Ghinidigh
+
+        <b>Caibidil 4      An Aidiacht</b>
+        <b>An Tagairt      An Teideal                                                                    lch</b>
+        <b>4A</b>              Séimhiú ar Aidiacht Cháilíochta san Uimhir Uatha                              <b>58</b>
+        <b>4B</b>              Séimhiú ar Aidiacht Cháilíochta san Uimhir Iolra                              <b>58</b>
+        <b>4C</b>              Coimriú san Uatha agus san Iolra                                              <b>62</b>
+        <b>4D</b>              Achoimre ar Dhíochlaontaí na hAidiachta – Firinscneach Uatha                  <b>64</b>
+        <b>4E</b>              Achoimre ar Dhíochlaontaí na hAidiachta – Baininscneach Uatha                 <b>64</b>
+        <b>4F</b>              Achoimre ar Dhíochlaontaí na hAidiachta – Firinscneach Iolra                  <b>65</b>
+        <b>4G</b>              Achoimre ar Dhíochlaontaí na hAidiachta – Baininscneach Iolra                 <b>65</b>

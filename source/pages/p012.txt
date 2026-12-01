@@ -1,0 +1,39 @@
+### PDF page 12 | original page xii
+        <b>5EE</b>             Díochlaonadh Ainmneacha Briathartha a bhfuil Dhá Fhoirm orthu sa              <b>104</b>
+                        Ghinideach – Foirm de réir Ceann de na Díochlaontaí
+        <b>5FF</b>             Díochlaonadh Ainmneacha Briathartha a bhfuil Dhá Fhoirm orthu sa              <b>105</b>
+                        Ghinideach – Foirm na hAidiachta Briathartha agus Foirm de réir Ceann
+                        de na Díochlaontaí
+
+        <b>Caibidil 6      An Dobhriathar</b>
+        <b>An Tagairt      An Teideal                                                                    lch</b>
+        <b>6A</b>              Dobhriathra Áite                                                              <b>110</b>
+        <b>6B</b>              Dobhriathra Treo                                                              <b>110</b>
+        <b>6C</b>              Airde an Chompáis                                                             <b>111</b>
+
+        <b>Caibidil 7      An Chopail</b>
+        <b>An Tagairt      An Teideal                                                                    lch</b>
+        <b>7A</b>              Foirmeacha Simplí i bPríomhchlásal – An Aimsir Láithreach agus                <b>116</b>
+                        an Aimsir Fháistineach
+        <b>7B</b>              Foirmeacha Simplí i bPríomhchlásal – An Aimsir Chaite, an Aimsir              <b>117</b>
+                        Ghnáthchaite agus an Modh Coinníollach – An Fhoirm Dheimhneach
+        <b>7C</b>              Foirmeacha Simplí i bPríomhchlásal – An Aimsir Chaite, an Aimsir              <b>117</b>
+                        Ghnáthchaite agus an Modh Coinníollach – An Fhoirm Dhiúltach agus
+                        an Fhoirm Cheisteach
+        <b>7D</b>              Foirmeacha Simplí i dtús Fochlásail, seachas Clásal Coibhneasta               <b>119</b>
+                        – An Aimsir Láithreach agus an Aimsir Fháistineach
+        <b>7E</b>              Foirmeacha Simplí i dtús Fochlásail, seachas Clásal Coibhneasta               <b>120</b>
+                        – An Aimsir Chaite, an Aimsir Ghnáthchaite agus an Modh Coinníollach
+                        – <i>gur</i> agus <i>gurbh</i>
+        <b>7F</b>              Foirmeacha Simplí i dtús Fochlásail, seachas Clásal Coibhneasta – An Aimsir   <b>121</b>
+                        Chaite, An Aimsir Ghnáthchaite agus an Modh Coinníollach – <i>go mba</i> agus <i>go mb’</i>
+        <b>7G</b>              Foirmeacha Simplí i dtús Fochlásail, seachas Clásal Coibhneasta – An Aimsir   <b>121</b>
+                        Chaite, an Aimsir Ghnáthchaite agus an Modh Coinníollach – <i>nár</i> agus <i>nárbh</i>
+        <b>7H</b>              Foirmeacha Simplí i gClásal Coibhneasta Díreach – An Aimsir Láithreach agus   <b>122</b>
+                        an Aimsir Fháistineach
+        <b>7I</b>              Foirmeacha Simplí i gClásal Coibhneasta Díreach – An Aimsir Chaite,           <b>122</b>
+                        an Aimsir Ghnáthchaite agus an Modh Coinníollach
+        <b>7J</b>              Foirmeacha Simplí i gClásal Coibhneasta Indíreach – An Aimsir                 <b>123</b>
+                        Láithreach agus an Aimsir Fháistineach
+        <b>7K</b>              Foirmeacha Simplí i gClásal Coibhneasta Indíreach – An Aimsir Chaite, an      <b>123</b>
+                        Aimsir Ghnáthchaite agus an Modh Coinníollach

@@ -1,0 +1,37 @@
+### PDF page 25 | original page xxv
+ <b>An Caighdeán Oifigiúil</b>
+
+ <b>NODA AGUS MÍNITHE GRAMADAÍ</b>
+
+    <b>Noda</b>
+    <b>ar lean.</b>                   ar leanúint
+    <b>bain.</b>                      baininscneach
+    <b>fir.</b>                       firinscneach
+    <b>gin.</b>                       tuiseal ginideach
+    <b>gin. iol.</b>                  tuiseal ginideach iolra
+    <b>iol.</b>                       iolra
+    <b>sb.</b>                        saorbhriathar
+    <b>tabh.</b>                      tuiseal tabharthach
+    <b>u.</b>                         uatha
+    <b>()</b>                         féadtar focail faoi lúibíní cruinne i lár sampla a úsáid nó a fhágáil ar lár
+
+    <b>Mínithe Gramadaí</b>
+    <b><i>a</i> as <i>do</i></b>                    tagairt don mhír <i>a</i> a dhíorthaítear as <i>do</i>, e.g., <i>rud a dhéanamh</i>
+    <b>abairt chopaileach</b>         abairt ina gceanglaítear an t-ainmní leis an bhfaisnéis, e.g., <i>ba cheoltóir é</i>;
+                               <i>is fada liom uaim í</i>
+    <b>abairtín</b>                   abairtín a bhfuil feidhm dhobhriathair aige, e.g., <i>chríochnaigh siad</i> <b><i>ar deireadh</i></b>;
+    <b>dobhriathartha</b>             <i>níl sé</i> <b><i>ar fáil</i></b>
+    <b>aidiacht</b>                   focal a cháilíonn ainmfhocal nó forainmneach, e.g., <i>an carr</i> <b><i>dearg</i></b>; <i>an bosca</i> <b><i>mór</i></b>;
+                               <i>tá sé</i> <b><i>fliuch</i></b>
+    <b>ainm briathartha</b>           focal a bhfuil feidhm ainmfhocail agus feidhm bhriathair araon aige, e.g., <i>deireadh</i>
+                               <b><i>na heitilte</i></b>, <i>ag</i> <b><i>eitilt</i></b>; <b><i>foghlaim</i></b> <i>a fháil</i>, <i>ag</i> <b><i>foghlaim</i></b>
+    <b>ainm dílis</b>                 ainm duine nó áite áirithe, e.g., <i>Liam</i>; <i>Éire</i>
+    <b>ainmfhocal</b>                 focal a úsáidtear chun tagairt do dhuine nó d’áit nó do rud nó d’idé, e.g., <i>bean</i>;
+                               <i>bóthar</i>; <i>camán</i>; <i>díograis</i>
+    <b>ainmní</b>                     an príomh-ainmfhocal (nó a chothrom) in abairt, e.g., <i>cheannaigh</i> <b><i>Nuala</i></b> <i>mála nua</i>,
+                               <i>tá</i> <b><i>páipéar</i></b> <i>ar an mbord; canfaidh</i> <b><i>sé</i></b> <i>amhrán</i>
+    <b>clásal</b>                     frása atá nasctha le frása eile, e.g., <i>chuaigh sí chun na hoifige</i> [<i>agus thosaigh sí ag</i>
+                               <i>obair</i>]; [<i>tá an lá tirim</i>] <i>ach níl sé te</i>
+    <b>clásal coibhneasta</b>         clásal ina bhfuil mír choibhneasta nó ina bhfuil foirm choibhneasta den bhriathar,
+                               e.g., <i>sin í an cailín</i> <b><i>a dhún an doras ar maidin</i></b>; <i>cá bhfuil an bhróg</i> <b><i>nár ghlan tú inné</i></b>?
+    <b>consan caol</b>                consan ar <i>e</i> nó <i>i</i> an guta is cóngaraí dó

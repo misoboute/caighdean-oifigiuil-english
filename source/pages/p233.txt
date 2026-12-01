@@ -1,0 +1,40 @@
+### PDF page 233 | original page 205
+           (f) más é atá sa réamhtheachtaí réamhfhocal simplí, réamhfhocal comhshuite, forainmneach
+                réamhfhoclach nó frása dobhriathartha a thugtar chun tosaigh agus an chopail roimhe chun béim a
+                leagan air (féach 11.8.4):
+
+                Déanfar an obair de réir a chéile.
+                     à Is de réir a chéile <b>a dhéanfar</b> an obair.
+                Shábháil mé an t-airgead sa chomhar creidmheasa.
+                     à Is sa chomhar creidmheasa <b>a shábháil</b> mé an t-airgead.
+                Bíonn sé ag labhairt thar ceann an pholaiteora.
+                     à Is thar ceann an pholaiteora <b>a bhíonn</b> sé ag labhairt.
+                Fuair mé an bronntanas uaidh.
+                     à Is uaidh <b>a fuair</b> mé an bronntanas.
+
+ <b>11.3      An Clásal Coibhneasta Indíreach</b>
+
+ <b>11.3.1</b>    Clásal coibhneasta indíreach a bhíonn i gceist sna cásanna seo a leanas. Déantar tagairt le hiartheachtaí
+           sa chlásal coibhneasta indíreach don réamhtheachtaí sa phríomhchlásal. Úsáidtear clásal coibhneasta
+           indíreach–
+
+           (a) chun débhrí a sheachaint nuair is cuspóir díreach don bhriathar sa chlásal coibhneasta an
+                réamhtheachtaí (féach 11.2.1(b) roimhe seo):
+
+                Phóg Gearóid an bhean sin.
+                     à Sin í an bhean <b>ar phóg</b> Gearóid <b>í</b>.
+                Buailfidh an sliotar an fear sin.
+                     à Sin é an fear <b>a mbuailfidh</b> an sliotar <b>é</b>.
+                Chaill an cailín a cóta nua.
+                     à Ba chóta nua an cóta <b>ar chaill</b> an cailín <b>é</b>.
+
+           (b) más cuspóir d’ainm briathartha sa chlásal coibhneasta an réamhtheachtaí:
+
+                Cheannaigh sí an gúna. Bhí mé ag iarraidh é a fháil.
+                     à Cheannaigh sí an gúna <b>a raibh</b> mé ag iarraidh <b>é</b> a fháil.
+                Dhíol siad an chathaoir. Bhí mé ag moladh í a choimeád.
+                     à Dhíol siad an chathaoir <b>a raibh</b> mé ag moladh <b>í</b> a choimeád.
+
+                <b>Nóta:</b>     Is féidir clásal coibhneasta díreach den sórt seo a leanas a úsáid i gcás (b) freisin, e.g.,
+                          <i>Cheannaigh sí an gúna a bhí mé ag iarraidh a fháil</i>; <i>Dhíol siad an chathaoir a bhí mé ag</i>
+                          <i>moladh a choimeád</i> (féach 11.2.1(c)).

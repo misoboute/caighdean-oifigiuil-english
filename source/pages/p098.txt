@@ -1,0 +1,54 @@
+### PDF page 98 | original page 70
+              (b) (i) Is ionann foirmeacha an mhodha fhoshuitigh chaite agus foirmeacha na haimsire gnáthchaite
+                        spleáiche (ach amháin i gcás an bhriathair <i>bí</i>) (féach an Fhoirm Spleách, 5.1.8). Is féidir freisin
+                        foirm an mhodha choinníollaigh a úsáid thar ceann an fhoshuitigh chaite más san aimsir chaite,
+                        san aimsir ghnáthchaite nó sa mhodh coinníollach atá an príomhchlásal, e.g., <i>Tháinig</i> (<i>thagadh</i>,
+                        <i>thiocfadh</i>) <i>sí isteach sula bhfeictí</i> (<i>bhfeicfí</i>) <i>í</i>. I gcás an bhriathair <i>bí</i> is ionann foirmeacha don
+                        mhodh foshuiteach caite agus don mhodh coinníollach.
+
+                   (ii) Sna táblaí sa chaibidil seo, léirítear an modh foshuiteach láithreach leis an mír <i>go</i>. Bíodh go
+                        leanann urú an mhír sin agus roinnt eile, ní hamhlaidh i gcás gach míre a ghabhann leis an modh
+                        foshuiteach. Séimhiú a leanann <i>nár</i>, e.g., <i>Nár fhana sé i bhfad</i>.
+
+    <b>5.1.6     An Mhír Dhiúltach</b>
+              Is í <i>ní</i> (<i>níor</i>) an mhír dhiúltach agus léirítear í sna táblaí ina dtugtar an fhoirm dhiúltach.
+
+    <b>5.1.7     An Fhoirm Neamhspleách</b>
+              Is í an fhoirm neamhspleách an fhoirm den bhriathar a úsáidtear i bpríomhchlásal ráiteasach dearfach, e.g.,
+              <i>bhí mé</i>; <i>ceannóidh sé</i>; <i>mholfadh sí</i>. Mura bhfuil a mhalairt ráite, is í an fhoirm neamhspleách a thugtar sa
+              réimniú sa chuid eile den chaibidil seo, ach amháin sa Mhodh Foshuiteach Láithreach.
+
+    <b>5.1.8     An Fhoirm Spleách</b>
+              Is í an fhoirm spleách a leanann na cónaisc, na forainmneacha coibhneasta agus na míreanna briathartha
+              seo: <i>a/ar</i> (= an mhír choibhneasta), <i>a/ar</i> (= <i>an méid a</i>/<i>ar</i>), <i>an/ar</i>, <i>cá/cár</i>, <i>dá/dár</i> (<i>de</i> nó <i>do</i>+<i>a</i> (<i>ar</i>)) agus <i>dá</i>
+              (coinníollach), <i>go/gur</i>, <i>mura/murar</i>, <i>nach/nár</i>, <i>ní/níor</i>, <i>sula/sular</i> (féach 10.4.2 agus 10.8.2).
+                   <b>Nóta:</b>     San aimsir chaite amháin a úsáidtear na leaganacha a chríochnaíonn ar <i>-r</i> thuas (ach féach
+                             5.4.5).
+
+    <b>5.1.9     Aimsir an Bhriathair i gcás <i>má</i> agus <i>nuair</i></b>
+              Is í an aimsir ghnáthláithreach a leanann <i>má</i> chun coinníoll sa todhchaí a chur in iúl, e.g., <i>Déanfaidh mé um</i>
+              <i>thráthnóna é má bhíonn deis agam</i>. Is í an aimsir fháistineach a leanann <i>nuair</i> má táthar ag trácht ar rud atá
+              le tarlú amach anseo, e.g., <i>Glan é nuair a thiocfaidh tú isteach amárach</i>.
+
+    <b>5.1.10</b>    <b><i>Muid</i></b>
+              Is féidir <i>muid</i> a úsáid leis an bhfoirm scartha den bhriathar sa chéad phearsa iolra de rogha ar na foirmeacha
+              táite den bhriathar (a thugtar sna táblaí) i ngach uile mhodh agus aimsir. Tá comhstádas ag an bhfoirm
+              scartha <i>muid</i> agus ag na foirmeacha táite den bhriathar sa chéad phearsa iolra.
+
+      <b>An Aimsir/Modh                       An Fhoirm Scartha + <i>muid</i></b>           <b>An Fhoirm Tháite den Bhriathar</b>
+
+                                           molann muid                        molaimid
+      An Aimsir Láithreach
+                                           tá muid                            táimid
+                                           cheannaigh muid                    cheannaíomar
+      An Aimsir Chaite
+                                           ní fhaca muid                      ní fhacamar
+                                           d’itheadh muid                     d’ithimis
+      An Aimsir Ghnáthchaite
+                                           chrádh muid                        chráimis
+
+                                           láimhseoidh muid                   láimhseoimid
+      An Aimsir Fháistineach
+                                           rachaidh muid                      rachaimid
+
+    <b>Tábla 5A</b> An Fhoirm Scartha <i>muid</i>

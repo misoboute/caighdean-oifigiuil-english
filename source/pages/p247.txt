@@ -1,0 +1,33 @@
+### PDF page 247 | original page 219
+ An Caighdeán Oifigiúil
+
+ <b>TÁBLA NA ROGHANNA</b>
+
+ Ceadaítear roinnt roghanna sa Chaighdeán Oifigiúil. Mar áis tagartha, léirítear na roghanna sin sa tábla thíos.
+
+    <b>An Chaibidil       An Rogha                                                An Chrostagairt</b>
+
+    <b>1</b>                  An Tuiseal Tabharthach                                  1.4.4 N.B.
+                       An Córas Lárnach agus Córas an tSéimhithe               1.4 agus 1.7
+
+    <b>3</b>                  An tAlt le Giorrúcháin agus Acrainmneacha               3.2
+
+    <b>5</b>                  <i>Muid</i> agus an fhoirm scartha den bhriathar               5.1.10
+                       <i>Bí –</i> an chéad phearsa uatha, an aimsir láithreach       Tábla 5P
+                       <i>Clois</i>/<i>cluin</i>                                             Tábla 5Q
+                       <i>Déan</i> san aimsir chaite                                  Tábla 5R
+
+    <b>7</b>                  <i>Ba</i>/<i>ab</i>                                                   7.2.1B(d)
+                       <i>Gurbh</i>/<i>go mba</i>, <i>go mb’</i>                                    7.2.2B
+
+    <b>9</b>                  Na Maoluimhreacha 10,000+                               9.2.3
+                       An Córas Seanbhunaithe agus an Córas Simplithe          9.3.10; 9.3.11; 9.3.12; 9.4.5
+                                                                               agus 9.8
+                                                                               9.6.1(e)
+                       An Codán
+
+    <b>11</b>                 Clásal coibhneasta díreach nó indíreach tar éis         11.2.1(e) agus 11.3.1(g)
+                       dobhriathra ama
+                       An fhoirm choibhneasta den bhriathar                    11.7.4(a)
+
+ Tábla na Roghanna

@@ -1,0 +1,38 @@
+### PDF page 235 | original page 207
+           (d) nuair atá nasc ginidigh idir an réamhtheachtaí agus ainmní nó cuspóir (díreach nó indíreach) an
+                bhriathair sa chlásal coibhneasta. Sa chás sin, aidiacht shealbhach atá san iartheachtaí:
+
+                Bhí iníon na mná sin ar an teilifís aréir.
+                     à Sin í an bhean <b>a raibh a</b> hiníon ar an teilifís aréir.
+                Ghoid an gadaí carr na mná óige.
+                     à Ba bhean óg an bhean <b>ar ghoid</b> an gadaí <b>a</b> carr.
+                Cuireadh agallamh ar mhac an fhir sin.
+                     à Sin é an fear <b>ar cuireadh</b> agallamh ar <b>a</b> mhac.
+
+           (e) má dhéantar tagairt don réamhtheachtaí i gclásal briathartha ar clásal briathartha é atá faoi réir ag an
+                mbriathar sa chlásal coibhneasta:
+
+                Cheap mé nach n-inseodh an duine sin an fhírinne choíche.
+                     à Ba dhuine é <b>ar cheap</b> mé nach n-inseodh <b>sé</b> an fhírinne choíche.
+                Sílim go bhfaca mé iníon na mná sin ar an teilifís aréir.
+                     à Sin í an bhean <b>a sílim</b> go bhfaca mé <b>a</b> hiníon ar an teilifís aréir.
+                Creideann an t-oifigeach gur cuireadh iarratas ar chead pleanála isteach i leith
+                an fhoirgnimh sin.
+                     à Sin é an foirgneamh <b>a gcreideann</b> an t-oifigeach gur cuireadh
+                          iarratas ar chead pleanála isteach <b>ina leith</b>.
+                Teastaíonn uainn fál a thógáil idir an pháirc sin agus an bóthar.
+                     à Sin í an pháirc <b>a dteastaíonn</b> uainn fál a thógáil idir <b>í</b> agus an bóthar.
+
+                <b>Nóta:</b>     Féach freisin an míniú ar chlásal idiraisnéiseach in 11.4, e.g., <i>Ba dhuine í a cheap mé a chonaic</i>
+                          <i>mé cheana</i>.
+
+           (f) i gcás forainmnigh cheisteacha amhail <i>cé</i>, <i>cad</i> (<i>é</i>), etc. nuair a dhéantar réamhfhocal simplí,
+                réamhfhocal comhshuite nó forainmneach réamhfhoclach a thabhairt chun tosaigh san abairt chun
+                go dtagann sé go díreach ar lorg an fhorainmnigh cheistigh:
+
+                Cé hé + is ina aghaidh a bheidh sibh ag imirt.
+                     à Cé <b>ina aghaidh a mbeidh</b> sibh ag imirt?
+                Cad (é) + is ina thaobh a rinne tú sin.
+                     à Cad (é) <b>ina thaobh a ndearna</b> tú sin?
+                Cé hé + is leis a bhí tú ag caint.
+                     à Cé <b>leis a raibh</b> tú ag caint?

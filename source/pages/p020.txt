@@ -1,0 +1,48 @@
+### PDF page 20 | original page xx
+    <b>An Caighdeán Oifigiúil</b>
+
+    <b>COMHALTAÍ AN CHOISTE CHOMHAIRLIGH</b>
+
+    <b>An Dr Éamonn Ó hÓgáin (Cathaoirleach)</b>,                  <b>Eoin Ó Droighneáin</b>,
+    iarEagarthóir ar Fhoclóir Stairiúil na Nua-Ghaeilge,    Riarthóir an Aonaid Aistriúcháin agus Ateangaireachta,
+    Acadamh Ríoga na hÉireann, Baile Átha Cliath.           Acadamh na hOllscolaíochta Gaeilge,
+                                                            Ollscoil na hÉireann, Gaillimh.
+    <b>Máirín de Brún</b>,
+    iarStiúrthóir, Gaeleagras na Seirbhíse Poiblí,          <b>Bríd de Staic</b>,
+    An Roinn Airgeadais.                                    Príomh-Aistritheoir Cúnta, Rannóg an Aistriúcháin.
+
+    <b>An Dr Deirbhile Nic Craith</b>,                             <b>Oilibhéar de Búrca</b>,
+    Stiúrthóir Oideachais agus Taighde,                     Cigire Sinsearach,
+    Cumann Múinteoirí Éireann.                              An Roinn Oideachais agus Scileanna.
+
+    <b>An Dr Malachy Ó Néill</b>,                                  <b>Labhrás Ó Finneadha</b>,
+    Ceann Scoile, Scoil Theanga agus Litríocht na Gaeilge,   Seirbhís Aistriúcháin na Gaeilge,
+    Ollscoil Uladh.                                         Parlaimint na hEorpa.
+
+    <b>Éamonn Ó Dónaill</b>,                                       <b>Colm Breathnach</b>,
+    Stiúrthóir Oideachais,                                  Saoraistritheoir agus iarPhríomh-Aistritheoir Cúnta,
+    Coláiste na hÉireann/Gaelchultúr.                       Rannóg an Aistriúcháin.
+
+    <b>Séamas de Barra</b>,                                        <b>An Dr Ciarán Mac Murchaidh</b>,
+    iarEagarthóir Cúnta sa Ghúm (1974–2007);                Ceann Scoile, Fiontar agus Scoil na Gaeilge,
+    ar Fhoireann an Fhoclóra Gaeilge-Béarla (1975–1978).    Ollscoil Chathair Bhaile Átha Cliath.
+
+    <b>Colmcille Ó Monacháin</b>,                                  <b>Áine Ní Chonghaile</b>,
+    Ceann Aonad na Gaeilge, Ard-Stiúrthóireacht             Stiúrthóir Europus, An Cheathrú Rua, Co. na Gaillimhe.
+    an Aistriúcháin, An Coimisiún Eorpach.
+
+                                                            <b>An Fhoireann Tacaíochta</b>
+    <b>Gráinne Ní Lúbaigh</b>,
+    Saoraistritheoir agus Múinteoir Gaeilge,
+                                                            <b>Breda Ní Mhaoláin</b>,
+    Meánscoil San Nioclás, Rinn Ua gCuanach,
+                                                            Aistritheoir, Rannóg an Aistriúcháin.
+    Co. Phort Láirge.
+                                                            <b>Julie O’Farrell</b>,
+    <b>Maeve Eason</b>,
+                                                            Aistritheoir, Rannóg an Aistriúcháin.
+    Aistritheoir, Rannóg an Aistriúcháin.
+
+    <b>Tadhg Ó hÚrdail</b>,
+    iarOifigeach Cáilíochta, Aonad na Gaeilge,
+    Ard-Rúnaíocht Chomhairle an Aontais Eorpaigh.

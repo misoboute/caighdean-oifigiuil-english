@@ -1,0 +1,48 @@
+### PDF page 187 | original page 159
+    <b>AN UIMHIR                  AN tAINMNEACH                                 AN GINIDEACH</b>
+
+   1                fear ciallmhar amháin                       cóta aon fhir chiallmhair amháin
+                    bean shaibhir amháin                        geansaí aon mhná saibhre amháin
+                    an t-aon fhear cineálta amháin              cóta an aon fhir chineálta amháin
+                    an t-aon bhean dheas amháin                 geansaí na haon mhná deise amháin
+
+   2                beirt bhan mhisniúla                        oifig bheirt bhan mhisniúla
+                    beirt fhear chróga                          páistí bheirt fhear chróga
+                    beirt scoláirí chumasacha                   cóipleabhair bheirt scoláirí chumasacha
+                    an bheirt bhan mhisniúla                    oifig na beirte ban mhisniúla
+                    an bheirt fhear chróga                      páistí na beirte fear chróga
+                    an bheirt scoláirí chumasacha               cóipleabhair na beirte scoláirí chumasacha
+
+   3                triúr fear mór                              hataí triúr fear mór
+                    triúr girseach galánta                      gúnaí triúr girseach galánta
+                    an triúr bádóirí tuirseacha                 báid an triúr bádóirí tuirseacha
+
+   4                ceathrar (an ceathrar) scoláirí maithe      scrúduithe ceathrar (an cheathrar) scoláirí
+                                                                maithe
+
+   5                cúigear (an cúigear) fear inniúil           gaolta cúigear (an chúigear) fear inniúil
+
+   6                seisear (an seisear) ban cumasach           páistí seisear (an tseisear) ban cumasach
+
+   7                seachtar (an seachtar) bádóirí óga          long seachtar (an tseachtar) bádóirí óga
+
+   8                ochtar (an t-ochtar) báicéirí díograiseacha   cístí ochtar (an ochtar) báicéirí díograiseacha
+
+   9                naonúr (an naonúr) fear ocrach              talamh naonúr (an naonúr) fear ocrach
+
+   10               deichniúr (an deichniúr) girseach bríomhar   airgead deichniúr (an deichniúr) girseach
+                                                                bríomhar
+
+   11*              aon (an t-aon) imreoir déag thapa           cultacha aon (an aon) imreoir déag thapa
+
+   12               dháréag (an dáréag) scoláirí borba          leabhair dháréag (an dáréag) scoláirí borba
+
+ <b>Tábla 9U</b> Na hUimhreacha Pearsanta – An Aidiacht le hAinmfhocal atá ar lorg Uimhir Phearsanta
+           *Tabhair faoi deara go gcaitear le 11 mar a chaitear leis i gcóras na mbunuimhreacha, agus nach gcuirtear
+           an t-ainmfhocal sa ghinideach (féach 9.3.6(a) agus 9.3.7(a)(i)).
+
+ <b>9.4.4     Na hUimhreacha Pearsanta a Scríobh ina bhFigiúirí</b>
+
+           (a) Moltar na huimhreacha pearsanta ó 1–12 a scríobh ina bhfocail seachas ina bhfigiúirí. Má dhéantar
+                iad a scríobh ina bhfigiúirí, is mar bhunuimhreacha a chaitear leo, e.g., <i>2 bhean bheaga</i>, <i>4 bhádóir</i>
+                <i>cháiliúla</i>, <i>7 bhfeirmeoir shaibhre</i> (féach 9.3.8).

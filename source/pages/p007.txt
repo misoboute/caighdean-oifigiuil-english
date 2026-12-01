@@ -1,0 +1,30 @@
+### PDF page 7 | original page vii
+    <b>Caibidil 6       An Dobhriathar                                                                107</b>
+    <b>6.1</b>              Príomhchineálacha Dobhriathra                                                 <b>107</b>
+    <b>6.2</b>              Dobhriathra Modha agus Dobhriathra Ama agus Minicíochta                       <b>109</b>
+    <b>6.3</b>              Dobhriathra Áite agus Treo                                                    <b>110</b>
+    <b>6.4</b>              Airde an Chompáis                                                             <b>111</b>
+
+    <b>Caibidil 7       An Chopail                                                                    113</b>
+    <b>7.1</b>              Ginearálta                                                                    <b>113</b>
+    <b>7.2</b>              Foirmeacha Simplí na Copaile agus Athruithe Tosaigh                           <b>115</b>
+    <b>7.3</b>              Foirmeacha Cumaisc na Copaile                                                 <b>125</b>
+    <b>7.4</b>              An Modh Foshuiteach                                                           <b>130</b>
+
+    <b>Caibidil 8       An Forainmneach                                                               131</b>
+    <b>8.1</b>              Ginearálta                                                                    <b>131</b>
+    <b>8.2</b>              Na Forainmnigh Phearsanta                                                     <b>131</b>
+    <b>8.3</b>              Na hAidiachtaí Sealbhacha                                                     <b>133</b>
+    <b>8.4</b>              Na Forainmnigh Réamhfhoclacha                                                 <b>138</b>
+    <b>8.5</b>              Na Forainmnigh Cheisteacha                                                    <b>139</b>
+    <b>8.6</b>              Na Forainmnigh Thaispeántacha                                                 <b>140</b>
+
+    <b>Caibidil 9       An Uimhir                                                                     141</b>
+    <b>9.1</b>              Ginearálta                                                                    <b>141</b>
+    <b>9.2</b>              An Mhaoluimhir                                                                <b>142</b>
+    <b>9.3</b>              An Bhunuimhir                                                                 <b>144</b>
+    <b>9.4</b>              An Uimhir Phearsanta                                                          <b>154</b>
+    <b>9.5</b>              An Orduimhir                                                                  <b>160</b>
+    <b>9.6</b>              An Codán                                                                      <b>163</b>
+    <b>9.7</b>              An Uimhir Dheachúlach                                                         <b>168</b>
+    <b>9.8</b>              Achoimre ar na hUimhreacha                                                    <b>169</b>

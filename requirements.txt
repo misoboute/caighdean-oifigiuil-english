@@ -1,0 +1,3 @@
+pdfplumber>=0.11
+pypdf>=6.0
+Pillow>=10.0   # only needed for scripts/sheet.py (contact sheets for visual QA)

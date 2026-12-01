@@ -1,0 +1,37 @@
+### PDF page 13 | original page xiii
+    <b>7L</b>               Athruithe Tosaigh i ndiaidh an Leagain Dhiúltaigh den Chopail <i>ní</i>              <b>125</b>
+    <b>7M</b>               Forainmnigh Cheisteacha i gcumasc leis an gCopail – An Aimsir                 <b>125</b>
+                     Láithreach agus an Aimsir Fháistineach
+    <b>7N</b>               Forainmnigh Cheisteacha i gcumasc leis an gCopail – An Aimsir Chaite,         <b>126</b>
+                     an Aimsir Ghnáthchaite agus an Modh Coinníollach
+    <b>7O</b>               Réamhfhocail i gcumasc leis an gCopail – An Aimsir Láithreach agus an Aimsir   <b>126</b>
+                     Fháistineach
+    <b>7P</b>               Réamhfhocail i gcumasc leis an gCopail – An Aimsir Chaite, an Aimsir          <b>127</b>
+                     Ghnáthchaite agus an Modh Coinníollach
+    <b>7Q</b>               Cónaisc i gcumasc leis an gCopail – An Aimsir Láithreach agus an Aimsir       <b>127</b>
+                     Fháistineach
+    <b>7R</b>               Cónaisc i gcumasc leis an gCopail – An Aimsir Chaite, an Aimsir Ghnáthchaite   <b>128</b>
+                     agus an Modh Coinníollach
+    <b>7S</b>               <i>má</i> i gcumasc leis an gCopail – An Aimsir Láithreach agus an Aimsir            <b>128</b>
+                     Fháistineach
+    <b>7T</b>               <i>má</i> i gcumasc leis an gCopail – An Aimsir Chaite agus an Aimsir Ghnáthchaite   <b>129</b>
+    <b>7U</b>               <i>dá</i> agus an Chopail – An Modh Coinníollach                                     <b>129</b>
+    <b>7V</b>               An Modh Foshuiteach – An Aimsir Láithreach agus an Aimsir Fháistineach        <b>130</b>
+
+    <b>Caibidil 8       An Forainmneach</b>
+    <b>An Tagairt       An Teideal                                                                    lch</b>
+    <b>8A</b>               Na Forainmnigh Phearsanta                                                     <b>131</b>
+    <b>8B</b>               Na hAidiachtaí Sealbhacha                                                     <b>133</b>
+    <b>8C</b>               An Aidiacht Shealbhach agus <i>dhá</i>                                               <b>134</b>
+    <b>8D</b>               An Aidiacht Shealbhach agus <i>ceann</i> nó <i>cuid</i>                                     <b>134</b>
+    <b>8E</b>               An Aidiacht Shealbhach mar Chuspóir Ainm Bhriathartha                         <b>135</b>
+    <b>8F</b>               Na Forainmnigh Réamhfhoclacha                                                 <b>138</b>
+
+    <b>Caibidil 9       An Uimhir</b>
+    <b>An Tagairt       An Teideal                                                                    lch</b>
+    <b>9A</b>               Na Maoluimhreacha 0–19                                                        <b>142</b>
+    <b>9B</b>               Na Maoluimhreacha 20–99                                                       <b>142</b>
+    <b>9C</b>               Na Maoluimhreacha – Na Deicheanna                                             <b>143</b>
+    <b>9D</b>               Na Maoluimhreacha 100–9,999                                                   <b>143</b>
+    <b>9E</b>               Na Maoluimhreacha 10,000+                                                     <b>144</b>
+    <b>9F</b>               Na Bunuimhreacha 1–19                                                         <b>145</b>

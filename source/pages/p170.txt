@@ -1,0 +1,49 @@
+### PDF page 170 | original page 142
+    <b>9.2       An Mhaoluimhir</b>
+
+              Tugtar maoluimhir ar uimhir a úsáidtear i gcomhaireamh lom nuair nach gcuirtear líon nó ord rudaí nó
+              daoine in iúl, e.g., <i>a haon</i>; <i>a trí déag</i>; <i>a tríocha trí</i>; <i>céad nócha a cúig</i>; <i>míle, ceithre chéad seachtó a naoi</i>.
+
+    <b>9.2.1     Na Maoluimhreacha 0–99</b>
+
+              (a) Cuirtear an mhír <i>a</i> roimh uimhreacha ó 1–19, e.g., <i>a haon</i>; <i>a dó</i>; <i>a trí</i>; <i>bus a ceathair</i>; <i>a hocht déag</i>; agus
+                   i gcás 20–99 (seachas na deicheanna), cuirtear í roimh an uimhir dheiridh, e.g., <i>fiche a haon</i>; <i>daichead</i>
+                   <i>a sé</i>; <i>seachtó a hocht.</i>
+
+              (b) Tá comhstádas ag na focail <i>ceathracha</i> agus <i>daichead</i>.
+
+              Seo mar a scríobhtar na maoluimhreacha ó 0–19.
+
+                                         <b>NA MAOLUIMHREACHA 0–19</b>
+
+      0–10      náid/neamhní, a haon, a dó, a trí, a ceathair, a cúig, a sé, a seacht, a hocht, a naoi, a deich
+
+      11–19     a haon déag, a dó dhéag, a trí déag, a ceathair déag, a cúig déag, a sé déag, a seacht déag,
+                a hocht déag, a naoi déag
+
+    <b>Tábla 9A</b> Na Maoluimhreacha 0–19
+
+              Tabhair faoi deara go n-úsáidtear an mhaoluimhir i gcúrsaí ama, e.g., <i>a haon a chlog</i>; <i>a seacht a chlog</i>; <i>a fiche</i>
+              <i>tar éis a cúig</i>. Seo mar a scríobhtar an t-am i bhfoirm figiúirí: <i>5.30 p.m</i>.; <i>4.26 p.m</i>.; <i>13:00</i>; <i>16:47</i>.
+
+              Seo mar a scríobhtar na maoluimhreacha ó 20–99. Tugtar an córas iomlán idir 20 agus 29 sa tábla agus
+              tugtar samplaí i gcás na ndeicheanna eile.
+
+                                         <b>NA MAOLUIMHREACHA 20–99</b>
+
+      20–29     fiche, fiche a haon, fiche a dó, fiche a trí,   60–69   seasca, seasca a ceathair, seasca a cúig,
+                fiche a ceathair, fiche a cúig, fiche a sé, fiche    seasca a sé
+                a seacht, fiche a hocht, fiche a naoi
+
+      30–39     tríocha, tríocha a ceathair, tríocha a cúig,   70–79   seachtó, seachtó a seacht, seachtó a hocht,
+                tríocha a sé                                         seachtó a naoi
+
+      40–49     daichead/ceathracha, daichead a seacht/    80–89     ochtó, ochtó a haon, ochtó a dó, ochtó a
+                ceathracha a seacht, daichead a hocht/               trí
+                ceathracha a hocht, daichead a naoi/
+                ceathracha a naoi
+
+      50–59     caoga, caoga a haon, caoga a dó, caoga a trí   90–99   nócha, nócha a ceathair, nócha a cúig,
+                                                                     nócha a sé
+
+    <b>Tábla 9B</b> Na Maoluimhreacha 20–99

@@ -1,0 +1,39 @@
+### PDF page 234 | original page 206
+              (c) nuair is cuspóir indíreach don bhriathar sa chlásal coibhneasta an réamhtheachtaí:
+
+                   Cuireadh an t-agallamh ar an mbean sin.
+                        à Sin í an bhean <b>ar cuireadh</b> an t-agallamh <b>uirthi</b>.
+                   Ceannaím éadaí ón bhfear sin.
+                        à Sin é an fear <b>a gceannaím</b> éadaí <b>uaidh</b>.
+                   Déantar tagairt don leabhar sa chlár.
+                        à Sin é an leabhar <b>a ndéantar</b> tagairt <b>dó</b> sa chlár.
+                   Rinneadh ráiteas thar ceann an chomhlachta sin.
+                        à Sin é an comhlacht <b>a ndearnadh</b> ráiteas <b>thar a cheann</b>.
+                   Cuireadh iarratas ar chead pleanála isteach i leith an fhoirgnimh.
+                        à Sin é an foirgneamh <b>ar cuireadh</b> iarratas ar chead pleanála isteach
+                             <b>ina leith</b>.
+
+              Tabhair faoi deara:
+
+                   (i) I gcás gur réamhfhocal simplí (<i>as</i>, <i>de</i>, <i>do</i>, etc.) a cheanglaíonn an briathar leis an gcuspóir
+                        indíreach, is féidir an réamhfhocal a thabhairt chun tosaigh roimh an mír choibhneasta. Déantar
+                        cumasc ansin idir na réamhfhocail <i>de</i>, <i>do</i>, <i>faoi</i>, <i>i</i>, <i>le</i>, <i>ó</i> agus <i>trí</i> agus na míreanna coibhneasta <i>a</i>
+                        agus <i>ar</i>, faoi seach (féach 11.6.1(c)).
+
+                   Cuireadh an t-agallamh ar an mbean sin.
+                        à Sin í an bhean <b>ar ar cuireadh</b> an t-agallamh.
+                   Ceannaím éadaí ón bhfear sin.
+                        à Sin é an fear <b>óna gceannaím</b> éadaí.
+                   Déantar tagairt don leabhar sa chlár.
+                        à Sin é an leabhar <b>dá ndéantar</b> tagairt sa chlár.
+
+                   (ii) I gcás gur réamhfhocal comhshuite (<i>ar son</i>, <i>i leith</i>, etc.) a cheanglaíonn an briathar leis an gcuspóir
+                        indíreach, is féidir an réamhfhocal comhshuite a thabhairt chun tosaigh. (Murab ionann agus (i)
+                        thuas, i gcás gur réamhfhocal comhshuite a thugtar chun tosaigh is clásal coibhneasta díreach
+                        an clásal briathartha a thagann ina dhiaidh.)
+
+                   Rinneadh an ráiteas thar ceann an chomhlachta sin.
+                        à Sin é an comhlacht <b>ar thar a cheann</b> a rinneadh an ráiteas.
+                   Cuireadh iarratas ar chead pleanála isteach i leith an fhoirgnimh.
+                        à Sin é an foirgneamh <b>ar ina leith</b> a cuireadh iarratas ar chead pleanála
+                             isteach.

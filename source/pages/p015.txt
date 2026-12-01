@@ -1,0 +1,20 @@
+### PDF page 15 | original page xv
+    <b>Caibidil 10      Na hAthruithe Tosaigh</b>
+    <b>An Tagairt       An Teideal                                                                    lch</b>
+    <b>10A</b>              Achoimre ar an Séimhiú                                                        <b>197</b>
+    <b>10B</b>              Achoimre ar an Urú                                                            <b>199</b>
+    <b>10C</b>              Achoimre ar <i>t</i> roimh Ghuta                                                     <b>200</b>
+    <b>10D</b>              Achoimre ar <i>t</i> roimh <i>s</i>                                                         <b>200</b>
+    <b>10E</b>              Achoimre ar <i>h</i> roimh Ghuta                                                     <b>200</b>
+    <b>10F</b>              Achoimre ar <i>d’</i> roimh Ghuta nó <i>fh</i>                                              <b>202</b>
+
+    <b>Caibidil 11      An Clásal Coibhneasta</b>
+    <b>An Tagairt       An Teideal                                                                    lch</b>
+    <b>11A</b>              An Clásal Idiraisnéiseach                                                     <b>209</b>
+    <b>11B</b>              An Clásal Breischéime                                                         <b>209</b>
+    <b>11C</b>              Foirmeacha Cumaisc – Réamhfhocail leis na Míreanna Coibhneasta                <b>211</b>
+                     <i>a</i> agus <i>ar</i>
+    <b>11D</b>              Foirmeacha na Copaile i gClásal Coibhneasta                                   <b>215</b>
+    <b>11E</b>              Foirmeacha Cumaisc – Réamhfhocail leis na Míreanna <i>ar</i>, <i>arb</i> agus <i>arbh</i>          <b>216</b>
+    <b>11F</b>              Focail agus Nathanna a leanann Clásal Coibhneasta Díreach iad                 <b>217</b>
+    <b>11G</b>              Focail agus Nathanna a leanann Clásal Coibhneasta Indíreach iad               <b>218</b>

@@ -1,0 +1,38 @@
+### PDF page 5 | original page v
+ <b>An Caighdeán Oifigiúil</b>
+
+ <b>CLÁR AN ÁBHAIR</b>
+
+    <b>An Réamhrá                                                                                     xvii</b>
+
+    <b>An Réamhrá leis an gCéad Eagrán                                                                xxi</b>
+
+    <b>Noda agus Mínithe Gramadaí                                                                     xxv</b>
+
+    <b>Caibidil 1       An tAlt                                                                       1</b>
+    <b>1.1</b>              Ginearálta                                                                    <b>1</b>
+    <b>1.2</b>              An Tuiseal Ainmneach agus an Tuiseal Cuspóireach Uatha                        <b>6</b>
+    <b>1.3</b>              An Tuiseal Tabharthach Uatha                                                  <b>7</b>
+    <b>1.4</b>              An Tuiseal Tabharthach Uatha – An Córas Lárnach                               <b>8</b>
+    <b>1.5</b>              An Tuiseal Ginideach Uatha                                                    <b>11</b>
+    <b>1.6</b>              An tIolra                                                                     <b>13</b>
+    <b>1.7</b>              An Tuiseal Tabharthach Uatha – Córas an tSéimhithe                            <b>15</b>
+
+    <b>Caibidil 2       An tAinmfhocal                                                                19</b>
+    <b>2.1</b>              Ginearálta                                                                    <b>19</b>
+    <b>2.2</b>              An Chéad Díochlaonadh                                                         <b>25</b>
+    <b>2.3</b>              An Dara Díochlaonadh                                                          <b>27</b>
+    <b>2.4</b>              An Tríú Díochlaonadh                                                          <b>30</b>
+    <b>2.5</b>              An Ceathrú Díochlaonadh                                                       <b>32</b>
+    <b>2.6</b>              An Cúigiú Díochlaonadh                                                        <b>34</b>
+    <b>2.7</b>              Ainmfhocail Neamhrialta                                                       <b>36</b>
+
+                     <b>Ainmfhocail Chinnte agus Éiginnte, Giorrúcháin agus Foirm</b>
+    <b>Caibidil 3                                                                                     37</b>
+                     <b>an Ainmnigh in ionad an Ghinidigh</b>
+    <b>3.1</b>              Ainmfhocail Chinnte agus Éiginnte                                             <b>37</b>
+    <b>3.2</b>              Giorrúcháin agus Acrainmneacha                                                <b>41</b>
+    <b>3.3</b>              Foirm an Ainmnigh in ionad an Ghinidigh                                       <b>44</b>
+        <b>3.3.1</b>        An tAinmfhocal Cinnte                                                         <b>44</b>
+        <b>3.3.2</b>        Ainmfhocal Cinnte nó Éiginnte                                                 <b>45</b>
+        <b>3.3.3</b>        An tAinmfhocal Éiginnte – An tAinm Briathartha                                <b>46</b>

@@ -1,0 +1,50 @@
+### PDF page 185 | original page 157
+    <b>AN UIMHIR              AN TUISEAL AINMNEACH                         AN TUISEAL GINIDEACH</b>
+
+                    fear amháin/aon fhear amháin                hata aon fhir amháin
+   1
+                    bean amháin/aon bhean amháin                hata aon mhná amháin
+
+   2                beirt bhan                                  páistí bheirt bhan
+
+   3                triúr bádóirí                               báid triúr bádóirí
+
+   4                ceathrar scoláirí                           torthaí ceathrar scoláirí
+
+   5                cúigear fear                                gaolta cúigear fear
+
+   6                seisear ban                                 páistí seisear ban
+
+   7                seachtar bádóirí                            long seachtar bádóirí
+
+   8                ochtar báicéirí                             cístí ochtar báicéirí
+
+   9                naonúr fear                                 talamh naonúr fear
+
+   10               deichniúr girseach                          airgead deichniúr girseach
+
+   11*              aon imreoir déag                            cultacha aon imreoir déag
+
+   12               dháréag bádóirí                             soitheach dháréag bádóirí
+
+ <b>Tábla 9S</b> Na hUimhreacha Pearsanta – Foirm an Ainmfhocail ar lorg Uimhir Phearsanta
+           *Tabhair faoi deara go gcaitear le 11 mar a chaitear leis i gcóras na mbunuimhreacha, agus nach gcuirtear
+           an t-ainmfhocal sa ghinideach (féach 9.3.6(a)).
+
+           (b) <b>An t-alt roimh uimhir phearsanta a bhfuil ainmfhocal ar a lorg</b>
+
+                (i) Is é foirm uatha an ailt a úsáidtear roimh na huimhreacha pearsanta. Is firinscneach dóibh go léir
+                    ach amháin <i>beirt</i>.
+
+                (ii) Ní shéimhítear <i>dháréag</i> i ndiaidh an ailt, <i>aon</i> ná <i>céad</i>, e.g., <i>an Dáréag Aspal</i>; <i>gach aon dáréag</i>
+                    <i>scoláirí</i>; <i>an chéad dáréag múinteoirí a cháiligh</i>.
+
+                (iii) Má tá an focal <i>beirt</i>, agus é sa ghinideach ar lorg an ailt, á cháiliú le hainmfhocal a thagann ina
+                    dhiaidh, is sa ghinideach iolra a bhíonn an t-ainmfhocal agus ní shéimhítear é (ach téann athrú
+                    an ghinidigh ar an bhfocal <i>beirt</i>), e.g., <i>tuairimí na beirte múinteoirí</i>; <i>nótaí na beirte saineolaithe</i>;
+                    <i>tuairiscí na beirte comhfhreagraithe</i>; <i>tithe na beirte deartháireacha</i>.
+
+                (iv) Ní théann athrú foirme sa ghinideach ar na huimhreacha pearsanta ó <i>triúr</i> go <i>dháréag</i> ná
+                    ar an ainmfhocal ar a lorg, ach imríonn an t-alt ar thúslitir na n-uimhreacha pearsanta mar
+                    a d’imreodh ar ghinideach aon ainmfhocail uatha eile, e.g., <i>cótaí an cheathrar daltaí</i>; <i>oifig an</i>
+                    <i>tseachtar tréidlianna</i>; <i>Scoil an tSeachtar Laoch</i>.

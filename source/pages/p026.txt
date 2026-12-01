@@ -1,0 +1,40 @@
+### PDF page 26 | original page xxvi
+        <b>consan inséimhithe</b>        consan ar féidir séimhiú a chur air <i>– b</i>, <i>c</i>, <i>d</i>, <i>f</i>, <i>g</i>, <i>m</i>, <i>p</i>, <i>s</i> (ach amháin i gcás <i>sc-</i>, <i>sf-</i>,
+                                  <i>sm-</i>, <i>sp-</i>, <i>st-</i> agus <i>sv-</i>) agus <i>t</i>
+        <b>consan inuraithe</b>          consan ar féidir urú a chur air <i>– b</i>, <i>c</i>, <i>d</i>, <i>f</i>, <i>g</i>, <i>p</i> agus <i>t</i>
+        <b>consan leathan</b>            consan ar <i>a</i>, <i>o</i> nó <i>u</i> an guta is cóngaraí dó
+        <b>cuspóir</b>                   ainmfhocal (nó a chothrom) a sheasann do dhuine (nó rud) ar a ndéantar
+                                  gníomhú, e.g., <i>léigh mé</i> <b><i>leabhar</i></b>; <i>tá an</i> <b><i>leabhar</i></b> <i>léite agam; léigh mé</i> <b><i>é</i></b><i>;</i>
+        <b>díspeagadh</b>                iarmhír a dhéanann athrú beag ar ainmfhocal, e.g., <i>-ín</i>; ainmfhocal a bhfuil iarmhír
+                                  den saghas sin curtha leis, e.g., <i>buachaillín</i>
+        <b>dobhriathar</b>               focal nó grúpa focal a cháilíonn focal eile nach ainmfhocal ná forainmneach é,
+                                  e.g., <i>rith sé go</i> <b><i>tapa</i></b>; <i>bhí sé mall</i> <b><i>go leor</i></b>; <i>bhí sí thuas</i> <b><i>beagnach</i></b> <i>nuair a thit sí</i>
+        <b>dobhriathar</b>               dobhriathar a bhfuil foirm aidiachta aige (ar lorg <i>go</i> nó gan <i>go</i>), e.g., <i>ní thagann sí</i>
+        <b>aidiachtach</b>               <b><i>minic</i></b> <i>go leor</i>; <i>bhí sé</i> <b><i>díreach</i></b> <i>ag éirí</i>; <i>d’iarr sí air labhairt</i> <b><i>go cruinn</i></b>
+        <b>fochlásal</b>                 clásal atá spleách ar an bpríomhchlásal lena mbaineann, e.g., <i>chuala mé scéal</i>
+                                  <b><i>nuair a bhí mé óg</i></b>
+        <b>fochlásal</b>                 fochlásal a thosaíonn ar réamhfhocal, e.g., <i>chun na bainise</i>; <i>ó dhaltaí scoile</i>;
+        <b>réamhfhoclach</b>             <i>leis an Roinn</i>
+        <b>forainmneach</b>              forainmneach a thagann roimh an ní dá bhfuil sé ag tagairt, e.g., <i>tá</i> <b><i>a</i></b> <i>fhios agam</i>
+        <b>réamhthagrach</b>             <i>gurb ise a rinne é</i>; <i>ba mhaith liom</i> <b><i>a</i></b> <i>rá go bhfuilim an-bhuíoch díbh</i>
+        <b>feidhm aidiachtach</b>        feidhm arb ionann é agus feidhm aidiachta, is é sin le rá, ainmfhocal nó
+                                  forainmneach a cháiliú, e.g., <i>pingin</i> <b><i>ar bith</i></b>; <i>turas</i> <b><i>ar an Afraic</i></b>
+        <b>frása réamhfhoclach</b>       frása beag (ina bhfuil dhá fhocal, de ghnáth) a thosaíonn ar réamhfhocal,
+                                  e.g., <i>ar bith</i>; <i>ar leith</i>; <i>den scoth</i>; <i>in aisce</i>
+        <b>ginideach rannaíoch</b>       ginideach a cháilíonn ainmfhocal cainníochta nó páirte, e.g., <i>roinnt</i> <b><i>aráin</i></b>;
+                                  <i>mo chuid</i> <b><i>eolais</i></b>; <i>tuilleadh</i> <b><i>siúcra</i></b>
+        <b>iartheachtaí</b>              forainmneach, lena n-áirítear aidiacht shealbhach, lena dtagraítear siar don
+                                  réamhtheachtaí i gclásal coibhneasta indíreach, e.g., <i>sin é an fear a bhfuil an carr</i> <b><i>aige</i></b>
+        <b>infhilleadh</b>               foirceann focail a athrú chun feidhmeanna éagsúla an fhocail a thaispeáint,
+                                  e.g., <i>amhrán</i>, <i>amhráin</i>; <i>beag</i>, <i>bige</i>; <i>can</i>, <i>canaigí</i>
+        <b>lom</b>                       sna huimhreacha pearsanta, gan ainmfhocal ar a lorg
+        <b>príomhchlásal</b>             clásal nach bhfuil spleách ar aon chlásal eile, e.g., <b><i>chuala mé scéal</i></b> <i>nuair a bhí mé óg</i>
+        <b>réamhfhocal</b>               frása réamhfhoclach ar leith a bhfuil brí mar aonad leis agus arb é <i>réamhfhocal</i>
+        <b>comhshuite</b>                <i>+ ainmfhocal</i> is múnla dó de ghnáth, e.g., <i>ar nós</i>; <i>d’ainneoin</i>; <i>thar ceann</i>.
+                                  Is réamhfhocal comhshuite é frása réamhfhoclach den mhúnla sin má tá brí eile
+                                  leis an ainmfhocal i gcomhthéacs eile, mar shampla, is réamhfhocal comhshuite
+                                  é <i>i gcás</i> sa bhrí <i>más rud é</i>; ní réamhfhocal comhshuite <i>i gcás</i> sa bhrí <i>i mála</i>,
+                                  <i>in imeachtaí dlí</i>
+        <b>réamhfhocal simplí</b>        focal a chuirtear roimh ainmfhocal nó roimh fhorainmneach chun an bhaint atá
+                                  aige le focal eile san abairt a léiriú, e.g., <i>bhuail mé</i> <b><i>le</i></b> <i>hÁine</i>; <i>chuir sé fáilte</i> <b><i>roimh</i></b> <i>na</i>
+                                  <i>haíonna</i>

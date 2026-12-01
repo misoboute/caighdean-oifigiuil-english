@@ -1,0 +1,46 @@
+### PDF page 92 | original page 64
+    <b>4.7       Achoimre ar Dhíochlaontaí na nAidiachtaí</b>
+
+                                <b>AINMFHOCAL FIRINSCNEACH UATHA</b>
+
+      <b>Tuiseal         An Chéad Díochlaonadh           An Dara Díochlaonadh            An Tríú Díochlaonadh</b>
+
+      <b>Ainmneach</b>       an fear <b>beag</b>                    an fear <b>misniúil</b>                an cóta <b>buí</b>
+                      an peileadóir <b>clúiteach</b>         an duine <b>cóir</b>                   an garda <b>cróga</b>
+                      an buachaill <b>ciúin</b>              an t-óstóir <b>flaithiúil</b>          an duine <b>cuí</b>
+
+      <b>Gairmeach</b>       a fhir <b>bhig</b>                     a fhir <b>mhisniúil</b>                a gharda <b>chróga</b>
+                      a pheileadóir <b>chlúitigh</b>         a dhuine <b>chóir</b>                  a dhuine <b>chuí</b>
+                      a bhuachaill <b>chiúin</b>             a óstóir <b>fhlaithiúil</b>            a fhir <b>chliste</b>
+
+      <b>Tabharthach*</b> ag an bhfear <b>beag</b>                  don fhear <b>misniúil</b>              ar an gcóta <b>buí</b>
+                      don pheileadóir <b>clúiteach</b>       chuig an duine <b>cóir</b>             ag an ngarda <b>cróga</b>
+                      leis an mbuachaill <b>ciúin</b>        ón óstóir <b>flaithiúil</b>            leis an duine <b>cuí</b>
+
+      <b>Ginideach</b>       caipín an fhir <b>bhig</b>             eachtra an fhir <b>mhisniúil</b>       úinéir an chóta <b>bhuí</b>
+                      ainm an pheileadóra <b>chlúitigh</b>   clann an duine <b>chóir</b>            thar ceann an duine <b>chuí</b>
+                      rang an bhuachalla <b>chiúin</b>       comhairle an óstóra <b>fhlaithiúil</b>   guth an gharda <b>chróga</b>
+
+    <b>Tábla 4D</b> Achoimre ar Dhíochlaontaí na hAidiachta – Firinscneach Uatha        *Ach féach 1.7 Córas an tSéimhithe
+
+                               <b>AINMFHOCAL BAININSCNEACH UATHA</b>
+
+      <b>Tuiseal         An Chéad Díochlaonadh           An Dara Díochlaonadh            An Tríú Díochlaonadh</b>
+
+      <b>Ainmneach</b>       an bhean <b>bheag</b>                  an bhean <b>ghairmiúil</b>             an éide <b>ghalánta</b>
+                      an bhó <b>álainn</b>                   an tuairisc <b>mhíosúil</b>            an aiste <b>ghonta</b>
+                      an mháthair <b>imníoch</b>             an aiste <b>dheacair</b>               an mhí <b>fhada</b>
+
+      <b>Gairmeach</b>       a bhean <b>bheag</b>                   a bhean <b>ghairmiúil</b>              a bhean <b>chróga</b>
+                      a aintín <b>álainn</b>                 a aintín <b>fhlaithiúil</b>            a aintín <b>ghalánta</b>
+                      a mháthair <b>imníoch</b>              a mháthair <b>chóir</b>                a mháthair <b>chróga</b>
+
+      <b>Tabharthach</b>     don bhean <b>bheag</b>                 don bhean <b>ghairmiúil</b>            ar an éide <b>ghalánta</b>
+                      ag an aintín <b>álainn</b>             sa tuairisc <b>mhíosúil</b>            san aiste <b>ghonta</b>
+                      leis an máthair <b>imníoch</b>         san aiste <b>dheacair</b>              den mhí <b>fhada</b>
+
+      <b>Ginideach</b>       teach na mná <b>bige</b>               maoin na mná <b>gairmiúla</b>          luach na héide <b>galánta</b>
+                      peata na máthar <b>imníche</b>         fad na tuairisce <b>míosúla</b>        údar na haiste <b>gonta</b>
+                      ceol na haintín <b>áille</b>           teideal na haiste <b>deacra</b>        deireadh na míosa <b>fada</b>
+
+    <b>Tábla 4E</b> Achoimre ar Dhíochlaontaí na hAidiachta – Baininscneach Uatha

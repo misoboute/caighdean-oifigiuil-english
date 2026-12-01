@@ -1,0 +1,36 @@
+### PDF page 14 | original page xiv
+        <b>9G</b>              Na Bunuimhreacha – Foirmeacha na nAinmfhocal a bhfuil Leagan Iolra ar leith   <b>146</b>
+                        acu
+        <b>9H</b>              Na Bunuimhreacha – Samplaí d’Fhoirmeacha na nAinmfhocal a bhfuil Leagan       <b>147</b>
+                        Iolra ar leith acu
+        <b>9I</b>              Na Bunuimhreacha 1–19 – Foirm na hAidiachta                                   <b>147</b>
+        <b>9J</b>              Na Bunuimhreacha 1–19 – Foirm na hAidiachta leis na hAinmfhocail a bhfuil     <b>148</b>
+                        Leagan Iolra ar leith acu
+        <b>9K</b>              Na Bunuimhreacha 1–19 – An tAlt                                               <b>149</b>
+        <b>9L</b>              Na Bunuimhreacha 1–19 – An Tuiseal Ginideach leis an Alt                      <b>150</b>
+        <b>9M</b>              Na Bunuimhreacha – Tuiseal Ainmneach agus Tuiseal Ginideach na                <b>151</b>
+                        nDeicheanna
+        <b>9N</b>              Na Bunuimhreacha 21–99 – An Córas Seanbhunaithe agus an Córas Simplithe       <b>152</b>
+        <b>9O</b>              Na Bunuimhreacha 100+ – An Córas Seanbhunaithe agus an Córas Simplithe        <b>153</b>
+        <b>9P</b>              Na Bunuimhreacha 20+ ina bhFigiúirí – An Córas Seanbhunaithe agus an Córas    <b>153</b>
+                        Simplithe
+        <b>9Q</b>              Na hUimhreacha Pearsanta                                                      <b>154</b>
+        <b>9R</b>              Na hUimhreacha Pearsanta Loma – An Tuiseal Ainmneach agus an Tuiseal          <b>155</b>
+                        Ginideach leis an Alt
+        <b>9S</b>              Na hUimhreacha Pearsanta – Foirm an Ainmfhocail ar lorg Uimhir Phearsanta     <b>157</b>
+        <b>9T</b>              Na hUimhreacha Pearsanta – An tAlt roimh Uimhir Phearsanta a bhfuil           <b>158</b>
+                        Ainmfhocal ar a lorg
+        <b>9U</b>              Na hUimhreacha Pearsanta – An Aidiacht le hAinmfhocal atá ar lorg Uimhir      <b>159</b>
+                        Phearsanta
+        <b>9V</b>              Na hOrduimhreacha 1–100                                                       <b>161</b>
+        <b>9W</b>              Na hOrduimhreacha 100+                                                        <b>162</b>
+        <b>9X</b>              Na hOrduimhreacha sa Tuiseal Ginideach                                        <b>163</b>
+        <b>9Y</b>              Na Codáin – An tAinmneoir 2–19                                                <b>165</b>
+        <b>9Z</b>              Na Codáin – An tAinmneoir 20+                                                 <b>166</b>
+        <b>9AA</b>             Na Codáin – An tUimhreoir 2–10                                                <b>166</b>
+        <b>9BB</b>             Na Codáin – An tUimhreoir 2–10 – An Leagan le <i>ceann</i>/<i>cinn</i>                      <b>167</b>
+                        agus an Réamhfhocal <i>de</i>
+        <b>9CC</b>             Na Codáin – An tUimhreoir 11+                                                 <b>167</b>
+        <b>9DD</b>             Na Codáin – Uimhreoirí agus Ainmneoirí Móra                                   <b>168</b>
+        <b>9EE</b>             Achoimre ar na hUimhreacha 1–19                                               <b>169</b>
+        <b>9FF</b>             Achoimre ar na hUimhreacha 20+                                                <b>170</b>
