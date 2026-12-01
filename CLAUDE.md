@@ -63,4 +63,4 @@ pdftoppm -r 60 -f 150 -l 155 -png build/final.pdf /tmp/pg && python3 scripts/she
 
 - Edit `source/tr/` (or the scripts), rebuild, run `qa.py`, look at the pages you touched, then `make.sh --publish` and commit sources and `translation/` together.
 - Log notable decisions in `source/PROGRESS.md`; add new terminology to `source/GLOSSARY.md` first, then use it everywhere.
-- Licence: CC BY 4.0 (`LICENSE`); the original is © Houses of the Oireachtas under the Oireachtas (Open Data) PSI Licence. Keep the attribution in `README.md` intact.
+- Licences: the translation and `source/` are CC BY 4.0 (`LICENSE`); `scripts/` is MIT (`scripts/LICENSE`); the original is © Houses of the Oireachtas under the Oireachtas (Open Data) PSI Licence. Keep the attribution in `README.md` intact.

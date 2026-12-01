@@ -79,7 +79,10 @@ Spotted a mistranslation or a typo? Open an issue or a pull request. The transla
 
 ## Licence and attribution
 
-The translation, the source files and the scripts in this repository are licensed under the [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) licence (CC BY 4.0); see [`LICENSE`](LICENSE). Credit: *Gramadach na Gaeilge – An Caighdeán Oifigiúil (2017): English translation*, by Muhammad Ismail Soboute and Claude (Anthropic).
+This repository is under two licences:
+
+- **The translation and its sources** (`translation/`, `source/`, `README.md`): [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0); see [`LICENSE`](LICENSE). Credit: *Gramadach na Gaeilge – An Caighdeán Oifigiúil (2017): English translation*, by Muhammad Ismail Soboute and Claude (Anthropic).
+- **The scripts** (`scripts/`, `package.json`, `requirements.txt`): MIT; see [`scripts/LICENSE`](scripts/LICENSE).
 
 The original, *Gramadach na Gaeilge – An Caighdeán Oifigiúil* (© Houses of the Oireachtas, 2016–2017), included in `original/`, is re-used and translated under the [Oireachtas (Open Data) PSI Licence](https://www.oireachtas.ie/en/copyright-and-reuse), which applies the same CC BY 4.0 licence. Changes made: the explanatory text has been translated into English (Irish examples retained), the book has been re-typeset, and the Index has been re-sorted into English order. This translation is unofficial and is not endorsed by the Houses of the Oireachtas.
 
