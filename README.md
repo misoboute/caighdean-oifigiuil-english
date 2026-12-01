@@ -61,7 +61,7 @@ scripts/make.sh             # → build/final.docx and build/final.pdf
 scripts/make.sh --publish   # also copies them into translation/
 ```
 
-To fix a translation, edit the relevant file in `source/tr/` and rebuild.
+To fix a translation, edit the relevant file in `source/tr/`, rebuild, and run `python3 scripts/qa.py` (coverage of every table and section number, leftover Irish in the prose, and a check that every example made it into the PDF). Working on it with Claude Code? See [`CLAUDE.md`](CLAUDE.md).
 
 To regenerate the page extraction or the Index from the original:
 
@@ -79,7 +79,9 @@ Spotted a mistranslation or a typo? Open an issue or a pull request. The transla
 
 ## Licence and attribution
 
-The original, *Gramadach na Gaeilge – An Caighdeán Oifigiúil* (© Houses of the Oireachtas, 2016–2017), is re-used and translated under the [Oireachtas (Open Data) PSI Licence](https://www.oireachtas.ie/en/copyright-and-reuse), which applies the [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) licence. Changes made: the explanatory text has been translated into English (Irish examples retained), the book has been re-typeset, and the Index has been re-sorted into English order. This translation is unofficial and is not endorsed by the Houses of the Oireachtas.
+The translation, the source files and the scripts in this repository are licensed under the [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) licence (CC BY 4.0); see [`LICENSE`](LICENSE). Credit: *Gramadach na Gaeilge – An Caighdeán Oifigiúil (2017): English translation*, by Muhammad Ismail Soboute and Claude (Anthropic).
+
+The original, *Gramadach na Gaeilge – An Caighdeán Oifigiúil* (© Houses of the Oireachtas, 2016–2017), included in `original/`, is re-used and translated under the [Oireachtas (Open Data) PSI Licence](https://www.oireachtas.ie/en/copyright-and-reuse), which applies the same CC BY 4.0 licence. Changes made: the explanatory text has been translated into English (Irish examples retained), the book has been re-typeset, and the Index has been re-sorted into English order. This translation is unofficial and is not endorsed by the Houses of the Oireachtas.
 
 ## Credits
 

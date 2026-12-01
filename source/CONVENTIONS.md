@@ -5,10 +5,10 @@ Task: full English translation of "Gramadach na Gaeilge: An Caighdeán Oifigiúi
 User chose: Irish examples stay in Irish, NOT glossed. Translate all explanations, headings, table
 headers/labels, captions, notes, front/back matter.
 
-Source pages: /home/claude/work/pages/pNNN.txt (NNN = PDF page). <b> = bold/semibold, <i> = italic.
+Source pages: source/pages/pNNN.txt (NNN = PDF page). <b> = bold/semibold, <i> = italic.
 PDF page -> original printed page: p >= 29 => p-28; front matter roman (p5 = v).
-Output chunks: /home/claude/work/tr/NN_name.html (HTML fragments, concatenated in filename order).
-Progress log: /home/claude/work/PROGRESS.md. Terminology: /home/claude/work/GLOSSARY.md (keep consistent!).
+Output chunks: source/tr/NN_name.html (HTML fragments, concatenated in filename order).
+Progress log: source/PROGRESS.md. Terminology: source/GLOSSARY.md (keep consistent!).
 
 ## Markup (only these)
 - `<pb n="57"/>` original page marker at the start of each original page's content (inline if mid-paragraph).
@@ -41,9 +41,13 @@ Progress log: /home/claude/work/PROGRESS.md. Terminology: /home/claude/work/GLOS
   `<h1 class="bm" data-cols="2">` back-matter section (Index uses 2 cols); `<h1 class="fm" data-toc="0">` = not in contents.
   Cell classes: `<td class="lab">` beige label cell; table class `nolab` = no beige first column.
   `<div class="ex" data-level="2">` forces box indent. Index entries: `<p class="ixl">A</p>`, `<p class="ix1">`, `<p class="ix2">`.
-- Build: /home/claude/scripts/make.sh (parse -> docx-js -> PAGEREF fields -> LibreOffice PDF, two passes). Output build/final.docx/.pdf
+- Build: scripts/make.sh (parse -> docx-js -> PAGEREF fields -> LibreOffice PDF, two passes). Output build/final.docx/.pdf
 - Table class `exg`: shaded two/three-column example grid (e.g. "X → Y" examples), no borders.
 - Example-box line indent: `<div class="ex"><p data-indent="1">` (e.g. "but ..." contrast lines). Empty `<p></p>` = blank line.
-- Verb tables: <vb p=PDFPAGE b=BLOCK/> placeholders expand from work/vbcache.json (frozen; do not regenerate without re-checking indices)
+- Verb tables: <vb p=PDFPAGE b=BLOCK/> placeholders expand from source/vbcache.json (frozen; do not regenerate without re-checking indices)
 - Row class `sub`: beige sub-heading row (e.g. "The Indicative Mood") inside a table.
 - Images: `<img src="assets/x.png" data-width="15"/>` (width in cm), block level, centred.
+- Split rows (verb and summary tables): `<tr class="split" data-fixed="k">`: cells after the first k hold stacked
+  lines separated by `<br/>`. k=0 expands the row into one table row per line (grouped, no inner borders), so the
+  columns stay aligned whatever wraps; k>=1 (default) keeps the first k cells spanning the group and pads the
+  stacked cells where a wrap is predicted.
